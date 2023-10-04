@@ -12,7 +12,7 @@ public class Duplica {
         int nombreDuplicat;
 
         // obté el nombre a duplicar
-        nombreADuplicar = Integer.parseInt(args[2]);
+        nombreADuplicar = Integer.parseInt(args[0]);
 
         // calcula el doble
         nombreDuplicat = nombreADuplicar * 2;
