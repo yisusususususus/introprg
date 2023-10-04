@@ -19,8 +19,8 @@ public class Duplica {
 
         // mostra resultats
         System.out.print("El doble de ");
-        System.out.print(nombreDuplicat);
+        System.out.print(nombreADuplicar);
         System.out.print(" és ");
-        System.out.println(nombreADuplicar);
+        System.out.println(nombreDuplicat);
     }
 }
