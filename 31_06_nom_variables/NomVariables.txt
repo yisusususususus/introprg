@@ -1,0 +1,7 @@
+A) tallaSabates
+B) dataAniversari
+C) nom
+D) colorEscritori
+E) agradaLlimona
+F) lletraCanço
+G) llistaPelisLlibres
