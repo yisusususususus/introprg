@@ -1,0 +1,4 @@
+1) En la linia 13 es declara la variable numero.
+2) En la linia 21 s'inicialitza la variable numero.
+3) S'inicialitza amb la variable 30.
+4) Començaria amb el valor 30, despres sumaria al 36, despres divisaria al 12 i per ultim acabaria sent 2.
