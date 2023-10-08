@@ -1,0 +1,29 @@
+Comanda				Descripció
+
+$ mkdir carpeta/	crea una carpeta anomenada carpeta/
+
+$ cd carpeta/		canvia el directori actual a carpeta/
+
+$ cat fitxer		Mostrar el text que hi ha dins d'un fitxer
+
+$ gedit fitxer &	Per crear un fitxer.
+
+$ ls			Mostra la lista de fitxer i directori dins d'un directori.
+
+$ rm fitxer		Per eliminar un fitxer
+
+$ git init		Permet inicialitzar un repositori git
+
+$ git clone		Permet copiar repositoris existents
+
+$ git status		Mostra el estat d'un repositori
+
+$ git add		Per seleccionar el canvis que es preparant per la següent confirmació
+
+$ git commit		Es per guardar el que has fet en aquest moment.
+
+$ git push		Per pujar el contingut a un repositori
+
+$ git pull		Per extreure i descargar el contingut d'un repositori remot.
+
+
