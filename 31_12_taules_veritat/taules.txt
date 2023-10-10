@@ -1,0 +1,23 @@
+la Clara és major d'edat o bé la Clara és més jove que el Marc
+
+clara es major d'edat		clara es mes jove que el marc		clara es major d'edat i la clara es mes jove que el marc
+	true					true						true
+	true					false						false
+	false 					true						false
+	false					false						false						
+Al menys un de vosaltres, la Clara, el Marc o tu, és major d'edat
+
+	A				B				C				(A||(B||C))
+	true				true				true				true
+	true				true				false				true
+	true				false				true				true
+	false				true				true				true
+	false				false				false				false
+
+la Clara és major d'edat, i tu ets major que el Marc però no major que la Clara
+
+	A		(B>C(!B>A))		la Clara és major d'edat, i tu ets major que el Marc però no major que la Clara	
+	true		true							true
+	true		false							false
+	false		true							false
+	false 		false							false
