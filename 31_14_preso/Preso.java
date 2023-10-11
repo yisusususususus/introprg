@@ -9,6 +9,7 @@ public class Preso {
         System.out.println("Quants anys teniu?");
         int edat = Integer.parseInt(Entrada.readLine());
         if (18>=edat) {
+            System.out.println("Vos ja podeu anar a la presó!");
             System.out.println("Aneu amb compte " + nom);
         } else {
             System.out.println("Vos ja podeu anar a la presó!");
