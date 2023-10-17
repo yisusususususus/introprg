@@ -1,0 +1,16 @@
+Comença el programa 
+        |
+        V
+Llegeix el nombre 
+        |
+        V
+Despres, preguntaria si el numero es divisible per 2
+        |
+        V
+primer et dira si es par
+        |
+        V
+sino es par et dira que es impar
+        |
+        V
+Acabaria el programa 
