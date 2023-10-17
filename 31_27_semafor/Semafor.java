@@ -1,3 +1,7 @@
+/*
+ * Programa que em diu el color que te el semafor
+ * com resutat dependent del color em diu si puc corre, espera i passa
+ */
 public class Semafor {
     public static void main(String[] args) {
         System.out.println("Color?");
