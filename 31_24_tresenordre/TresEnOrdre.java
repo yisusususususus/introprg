@@ -1,3 +1,8 @@
+
+ /*
+ * Programa que ordena tres nombres amb el if
+ */
+
 public class TresEnOrdre {
     public static void main(String[] args) {
         System.out.println("Primer?");
