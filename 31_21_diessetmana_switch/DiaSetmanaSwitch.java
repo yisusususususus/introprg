@@ -28,7 +28,7 @@ public class DiaSetmanaSwitch {
                      break;
             case 12: monthString = "December";
                      break;
-            default: monthString = "Invalid month";
+            default: monthString = "Error";
                      break;
         }
         System.out.println(monthString);
