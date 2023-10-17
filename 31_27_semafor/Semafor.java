@@ -5,8 +5,14 @@ public class Semafor {
         if (color.equals("groc")) {
                 System.out.println("corre!");
         }
+        else {
+             System.out.println("ves a l'oculista");   
+        }
         if (color.equals("vermell")) {
             System.out.println("espera");
+        }
+        else {
+             System.out.println("ves a l'oculista");   
         }
         if (color.equals("verd")) {
             System.out.println("passa");
