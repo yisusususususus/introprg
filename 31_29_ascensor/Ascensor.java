@@ -1,3 +1,7 @@
+/*
+ * Programa que que fa el rol de ascensor a un volen anar (planta baixa, primer pis i segon pis)
+ * el resultat sera on volen, si volen pujar o baixar de la planta on estem
+ */
 public class Ascensor {
     public static void main(String[] args) {
         System.out.println("pis?");
