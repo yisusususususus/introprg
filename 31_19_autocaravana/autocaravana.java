@@ -1,3 +1,7 @@
+/*
+ * Aquest programa em dira tipus de caravana per el seu preu
+ * i en mostrara depedent del preu el tipus de caravana que teniem
+ */
 public class autocaravana {
     public static void main(String[] args) {
         int preu = Integer.parseInt(args[0]);
