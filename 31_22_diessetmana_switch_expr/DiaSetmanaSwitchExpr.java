@@ -1,3 +1,7 @@
+/*
+ * Aquest programa em dira dependent del numero un dia de la setmana pero amb el switch y d'una altra manera
+ * i en mostrara depedent del numero un dia de la setmana
+ */
 public class DiaSetmanaSwitchExpr {
     public static void main(String[] args) {
 
