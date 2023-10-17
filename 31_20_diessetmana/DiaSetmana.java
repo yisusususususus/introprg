@@ -1,3 +1,7 @@
+/*
+ * Aquest programa em dira dependent del numero em dira un dia de la setmana
+ * i en mostrara un dia de la setmana dependent del numero
+ */
 public class DiaSetmana {
     public static void main(String[] args) {
         int numero = Integer.parseInt(args[0]);
