@@ -4,7 +4,7 @@ public class ClassificaCaravana {
         if (preu < 50000) {
                 System.out.println("Econòmica");
         } else {
-                if (preu < 175000) {
+                if (preu <= 175000) {
                         System.out.println("General");
                 } else {
                         System.out.println("Luxe");
