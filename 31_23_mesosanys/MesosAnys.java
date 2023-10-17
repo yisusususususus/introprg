@@ -1,9 +1,9 @@
 public class MesosAnys {
     public static void main(String[] args) {
         System.out.println("Mes?");
-        int mes = Integer.parseInt(args[0]);
+        int mes = Integer.parseInt(Entrada.readLine());
         System.out.println("Any?");
-        int any = Integer.parseInt(args[0]);
+        int any = Integer.parseInt(Entrada.readLine());
         if (mes == 1 ) {
             System.out.println("Mes anterior " + 12 + "/" + (any-1) + " i mes següent " + (mes+1) + "/" + any);
         } else {
