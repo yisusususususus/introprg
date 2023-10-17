@@ -2,7 +2,7 @@
  * Aquest programa em dira si es parell o senar sense utilitzar el if
  * i en mostrara si es parell o senar
  */
-public class ParellSenar {
+public class ternari {
     public static void main(String[] args) {
         int numero = Integer.parseInt(args[0]);
         String resultat = (numero % 2 == 0) ? "parell" : "senar";
