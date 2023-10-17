@@ -1,3 +1,7 @@
+/*
+ * Programa que em diu la suma d'uns valors que li ha donat el client
+ * el resultat sera la suma del valors
+ */
 public class SumaPositius {
     public static void main(String[] args) {
 
