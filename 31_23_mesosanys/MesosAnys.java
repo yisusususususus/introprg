@@ -1,3 +1,7 @@
+/*
+ * Aquest programa em dira en mes seguent y anterior al que estem i esta fet amb el if i else
+ * i en mostrara el mes seguent y anterior del mes i any que hem posat
+ */
 public class MesosAnys {
     public static void main(String[] args) {
         System.out.println("Mes?");
