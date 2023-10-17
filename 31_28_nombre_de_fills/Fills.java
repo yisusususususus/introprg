@@ -1,3 +1,7 @@
+/*
+ * Programa que li pregunta al client quants fill te
+ * el resultat depen dels fills qui tingui el client
+ */
 public class Fills {
     public static void main(String[] args) {
         System.out.println("Quants fills tens?");
