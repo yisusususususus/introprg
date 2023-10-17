@@ -8,7 +8,7 @@ public class Fills {
             System.out.println("Tot el que t'has estalviat en bolquers!");
         } else if (fill == 1) {
             System.out.println("Compte de no mimar-lo massa!");
-        } else if (fill >= 1 && fill <= 5 ) {
+        } else if (fill >= 1 && fill <= 3 ) {
             System.out.println("No t'avorreixes a casa, eh?");
         } else if (fill > 4) {
             System.out.println("Tu sí fas país!");
