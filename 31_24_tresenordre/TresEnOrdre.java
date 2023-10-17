@@ -7,19 +7,21 @@ public class TresEnOrdre {
         System.out.println("Tercer?");
         int tercer = Integer.parseInt(Entrada.readLine());
         if (primer < segon && segon< tercer) {
-                System.out.println(primer + " , " + segon + " i " + tercer);
-        } else {
-                System.out.println(primer + " , " + tercer + " i " + segon);
+                System.out.println(primer + ", " + segon + " i " + tercer);
+        } else if (primer < tercer && tercer < segon) {
+                       System.out.println(primer + " , " + tercer + " i " + segon); 
+        } else if (segon < primer && primer < tercer) {
+                        System.out.println(segon + ", " + primer + " i " + tercer); 
+        } else if (segon < tercer && tercer < primer) {
+                        System.out.println(segon + ", " + tercer + " i " + primer);
+        } else if (tercer < segon && segon < primer) {
+                System.out.println(tercer + ", " + segon + " i " + primer);
+        } else if (tercer < primer && primer < segon) {
+                System.out.println(tercer + ", " + primer + " i " + segon);
         }    
-        if (segon < primer && primer< tercer) {
-                System.out.println(segon + " , " + primer + " i " + tercer);
-        } else {
-                System.out.println(segon + " , " + tercer + " i " + primer);
-        }
-        if (tercer < segon && segon< primer) {
-                System.out.println(tercer + " , " + segon + " i " + primer);
-        } else {
-                System.out.println(tercer + " , " + primer + " i " + segon);
-        }    
-    }
+        
+            
+        
+        
+}
 }
