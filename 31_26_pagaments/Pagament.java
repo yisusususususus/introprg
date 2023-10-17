@@ -1,3 +1,7 @@
+/*
+ * Programa que diu el preu de que em costa una cosa i quant tinc que pagar
+ * I al final em diu si en sobra, en falta o si ho tinc be el pagament
+ */
 public class Pagament {
     public static void main(String[] args) {
         System.out.println("Preu?");
