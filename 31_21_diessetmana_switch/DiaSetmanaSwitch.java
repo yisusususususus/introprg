@@ -1,7 +1,7 @@
 public class DiaSetmanaSwitch {
     public static void main(String[] args) {
 
-        int month = 8;
+        int month = Integer.parseInt(args[0]);
         String monthString;
         switch (month) {
             case 1:  monthString = "January";
