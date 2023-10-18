@@ -26,7 +26,7 @@ public class SumaPositius {
             System.out.println("Introdueix el tercer valor");
             valor = Integer.parseInt(Entrada.readLine());
             if (valor >= 0) {
-            suma = suma + valor;
+                suma = suma + valor;
         }
         }
         // mostrem el resultat
