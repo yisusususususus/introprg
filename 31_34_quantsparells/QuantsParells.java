@@ -9,34 +9,42 @@ public class QuantsParells {
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
             valor = Integer.parseInt(Entrada.readLine());
-            if (valor >= 0 && valor % 2 == 0) {
-                parell = parell + 1;
-            } else if (valor >= 0) {
+            if (valor >= 0) {
+            } else {
             System.out.println("Nombre de parells introduïts: " + parell);
+            }
+            if (valor % 2 == 0) {
+            parell = parell + 1;
             }
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
             valor = Integer.parseInt(Entrada.readLine());
-            if (valor >= 0 && valor % 2 == 0) {
-                parell = parell + 1;
-            } else if (valor >= 0) {
+            if (valor >= 0) {
+            } else {
             System.out.println("Nombre de parells introduïts: " + parell);
+            }
+            if (valor % 2 == 0) {
+            parell = parell + 1;
             }
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
             valor = Integer.parseInt(Entrada.readLine());
-            if (valor >= 0 && valor % 2 == 0) {
-                parell = parell + 1;
-            } else if (valor >= 0) {
+            if (valor >= 0) {
+            } else {
             System.out.println("Nombre de parells introduïts: " + parell);
+            }
+            if (valor % 2 == 0) {
+            parell = parell + 1;
             }
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
             valor = Integer.parseInt(Entrada.readLine());
-            if (valor >= 0 && valor % 2 == 0) {
-                parell = parell + 1;
-            } else if (valor >= 0) {
+            if (valor >= 0) {
+            } else {
             System.out.println("Nombre de parells introduïts: " + parell);
+            }
+            if (valor % 2 == 0) {
+            parell = parell + 1;
             }
         }
     }
