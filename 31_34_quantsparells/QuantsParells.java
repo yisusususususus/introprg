@@ -9,7 +9,6 @@ public class QuantsParells {
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
             valor = Integer.parseInt(Entrada.readLine());
-            System.out.println("Nombre de parells introduïts: " + parell);
             if (valor >= 0) {
                 parell = parell + 1;
             } else if (valor % 2 == 0) {
