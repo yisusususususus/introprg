@@ -13,7 +13,6 @@ public class QuantsParells {
             if (valor >= 0) {
                 parell = parell + 1;
             } else if (valor % 2 == 0) {
-            System.out.println("Nombre de parells introduïts: " + parell);
             }
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
@@ -21,7 +20,6 @@ public class QuantsParells {
             if (valor >= 0) {
                 parell = parell + 1;
             } else if (valor % 2 == 0) {
-            System.out.println("Nombre de parells introduïts: " + parell);
             }
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
@@ -29,7 +27,6 @@ public class QuantsParells {
             if (valor >= 0) {
                 parell = parell + 1;
             } else if (valor % 2 == 0) {
-            System.out.println("Nombre de parells introduïts: " + parell);
             }
         while (valor >= 0) {
             System.out.println("Introdueix un valor");
