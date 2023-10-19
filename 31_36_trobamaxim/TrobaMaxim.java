@@ -13,8 +13,8 @@ public class TrobaMaxim {
             if (valor >= maxim) {
                 maxim=valor;
                 
+            }
 }
-                System.out.println("El màxim és " + maxim);
-}
+             System.out.println("El màxim és " + maxim);
 }
 }
