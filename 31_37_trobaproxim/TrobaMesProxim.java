@@ -7,14 +7,13 @@ public class TrobaMesProxim {
         System.out.println("Introdueix l'àncora");
         int ancora = Integer.parseInt(Entrada.readLine());
         int proxim = Integer.MAX_VALUE;
-        if (ancora < 0) {
-                System.out.println("Àncora no vàlida");   
-        }
         System.out.println("Introdueix un valor");
         int valor = Integer.parseInt(Entrada.readLine());
         
         while (valor >= 0) {  
-                    
+        if (ancora < 0) {
+                System.out.println("Àncora no vàlida");   
+        }                    
          if (Math.abs(valor - ancora) < Math.abs(proxim - ancora)) {
                 if ((valor < proxim)){
                         proxim=valor;
