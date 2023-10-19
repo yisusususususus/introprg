@@ -4,17 +4,18 @@
  */
 public class TrobaMaxim {
     public static void main(String[] args) {
-        System.out.println("Introdueix un valor");
         int maxim = 0;
+        System.out.println("Introdueix un valor");
         int valor = Integer.parseInt(Entrada.readLine());
+ 
         while (valor >= 0) {
-            System.out.println("Introdueix un valor");
-            valor = Integer.parseInt(Entrada.readLine());
-            if (valor >= maxim) {
+            if (valor > maxim) {
                 maxim=valor;
-                
             }
-}
-             System.out.println("El màxim és " + maxim);
+            System.out.println("Introdueix un valor");
+            valor = Integer.parseInt(Entrada.readLine()); 
+            
+        }
+        System.out.println("El màxim és " + maxim);
 }
 }
