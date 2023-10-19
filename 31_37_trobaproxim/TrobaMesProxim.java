@@ -11,23 +11,21 @@ public class TrobaMesProxim {
         int valor = Integer.parseInt(Entrada.readLine());
         
         while (valor >= 0) {  
-        if (ancora < 0) {
-                System.out.println("Àncora no vàlida");   
-        }                    
+                if (ancora < 0) {
+                        System.out.println("Àncora no vàlida");   
+        }  else {                  
          if (Math.abs(valor - ancora) < Math.abs(proxim - ancora)) {
-                if ((valor < proxim)){
-                        proxim=valor;
                 }
+         }
+         System.out.println("Introdueix un valor");
+         valor = Integer.parseInt(Entrada.readLine());
          } 
          
-         if (valor >= 0){
+         if (proxim == Integer.MAX_VALUE){
+         System.out.println("No s'ha introduït cap valor positiu");
          }
          else {
-                System.out.println("No s'ha introduït cap valor positiu");
-        }
-        System.out.println("Introdueix valor");
-        valor = Integer.parseInt(Entrada.readLine());   
-       }
         System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim);
-}
+        }  
+       }
 }
