@@ -34,6 +34,7 @@ public class TrobaMesProxim {
          }
          else {
                 System.out.println("No s'ha introduït cap valor positiu");
+                break;
         }
         System.out.println("Introdueix un valor");
         valor = Entrada.readLine();
