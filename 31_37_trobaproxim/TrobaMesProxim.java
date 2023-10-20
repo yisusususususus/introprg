@@ -4,30 +4,34 @@
  */
 public class TrobaMesProxim {
     public static void main(String[] args) {
-        int ancora = 0;
-        int valor = 0;
         System.out.println("Introdueix l'àncora");
-        ancora = Integer.parseInt(Entrada.readLine());
+        String ancora = Entrada.readLine();
         int proxim = Integer.MAX_VALUE;
         System.out.println("Introdueix un valor");
-        valor = Integer.parseInt(Entrada.readLine());
-        
+        int valor = Integer.parseInt(Entrada.readLine());
+        int ancoraReal=0;
+ 
         while (valor >= 0) {  
-                if (ancora < 0) {
-                        System.out.println("Àncora no vàlida");   
-        }  else {                  
-         if (Math.abs(valor - ancora) < Math.abs(proxim - ancora)) {
-                }
-         }
-         System.out.println("Introdueix un valor");
-         valor = Integer.parseInt(Entrada.readLine());
-         } 
+                if (!ancora.isEmpty()) {
+                ancoraReal = Integer.parseInt(ancora);
+                        if (ancoraReal<0){
+                                System.out.println("Àncora no vàlida");   
+                        }
+                }                    
+                if (Math.abs(valor - ancoraReal) < Math.abs(proxim - ancoraReal)) {
+                        if ((valor < proxim)){
+                                proxim=valor;
+                        }
+                } 
          
-         if (proxim == Integer.MAX_VALUE){
-         System.out.println("No s'ha introduït cap valor positiu");
+         if (valor >= 0){
          }
          else {
-        System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim);
-        }  
+                System.out.println("No s'ha introduït cap valor positiu");
+        }
+        System.out.println("Introdueix valor");
+        valor = Integer.parseInt(Entrada.readLine());   
        }
+        System.out.println("El valor introduït més pròxim a " + ancoraReal + " és " + proxim);
+}
 }
