@@ -4,11 +4,13 @@
  */
 public class TrobaMesProxim {
     public static void main(String[] args) {
+        int ancora = 0;
+        int valor = 0;
         System.out.println("Introdueix l'àncora");
-        int ancora = Integer.parseInt(Entrada.readLine());
+        ancora = Integer.parseInt(Entrada.readLine());
         int proxim = Integer.MAX_VALUE;
         System.out.println("Introdueix un valor");
-        int valor = Integer.parseInt(Entrada.readLine());
+        valor = Integer.parseInt(Entrada.readLine());
         
         while (valor >= 0) {  
                 if (ancora < 0) {
