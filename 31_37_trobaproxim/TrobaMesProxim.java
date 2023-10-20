@@ -6,9 +6,9 @@ public class TrobaMesProxim {
     public static void main(String[] args) {
         System.out.println("Introdueix l'àncora");
         String ancora = Entrada.readLine();
+        System.out.println("Introdueix un valor");
         String valor = Entrada.readLine();
         int proxim = Integer.MAX_VALUE;
-        System.out.println("Introdueix un valor");
         int valorReal=0;
         int ancoraReal=0;
         while (valorReal >= 0) {  
@@ -32,8 +32,11 @@ public class TrobaMesProxim {
          else {
                 System.out.println("No s'ha introduït cap valor positiu");
         }
-        System.out.println("Introdueix valor");
-        valorReal = Integer.parseInt(Entrada.readLine());   
+        System.out.println("Introdueix un valor");
+        valorReal = Integer.parseInt(Entrada.readLine());
+        if (!valor.isEmpty()) {
+                      valorReal = Integer.parseInt(valor);
+                        }   
        }
         System.out.println("El valor introduït més pròxim a " + ancoraReal + " és " + proxim);
 }
