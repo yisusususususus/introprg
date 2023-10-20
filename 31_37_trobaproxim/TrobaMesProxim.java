@@ -19,10 +19,8 @@ public class TrobaMesProxim {
         System.out.println("No s'ha introduït cap valor positiu");
         }
         while (valor >= 0){                                    
-                if (Math.abs(valor - ancora) < Math.abs(proxim - ancora)) {
-                        if ((valor < proxim)){
-                                proxim=valor;
-                        }
+                if (Math.abs(valor - ancora) < Math.abs(proxim - ancora) || Math.abs(valor-ancora)== Math.abs(proxim-ancora) && valor<proxim) {
+                        proxim=valor;                        
                 } 
                 System.out.println("Introdueix un valor");
                 valor = Integer.parseInt(Entrada.readLine());
