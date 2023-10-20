@@ -15,7 +15,8 @@ public class TrobaMesProxim {
                 if (!ancora.isEmpty()) {
                 ancoraReal = Integer.parseInt(ancora);
                         if (ancoraReal<0){
-                                System.out.println("Àncora no vàlida");   
+                                System.out.println("Àncora no vàlida");
+                                return;   
                         }
                 }
                 if (!valor.isEmpty()) {
