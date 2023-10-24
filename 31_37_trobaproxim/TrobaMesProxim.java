@@ -16,15 +16,16 @@ public class TrobaMesProxim {
         int proxim = Integer.MAX_VALUE;
          if (valor<0){
                 System.out.println("No s'ha introduït cap valor positiu");
-        }
+        } else {
         while (valor >= 0){                                    
                 if (Math.abs(valor - ancora) < Math.abs(proxim - ancora) || Math.abs(valor-ancora)== Math.abs(proxim-ancora) && valor<proxim) {
                         proxim=valor;                        
                 } 
                 System.out.println("Introdueix un valor");
                 valor = Integer.parseInt(Entrada.readLine());
-                System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim);
-                } 
+                }
+                System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim); 
+}
 }
 }
 }
