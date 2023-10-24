@@ -9,14 +9,16 @@ public class TrobaMesProxim {
 
         
         if (ancora<=0){
-                System.out.println("Àncora no vàlida");   
+                System.out.println("Àncora no vàlida");
+                return;   
         }
         System.out.println("Introdueix un valor");        
         int valor = Integer.parseInt(Entrada.readLine());
         int proxim = Integer.MAX_VALUE;
         if (valor<0){
                 System.out.println("No s'ha introduït cap valor positiu");
-        } else {
+                return;
+        }
         while (valor >= 0){                                    
                 if (Math.abs(valor - ancora) < Math.abs(proxim - ancora) || Math.abs(valor-ancora)== Math.abs(proxim-ancora) && valor<proxim) {
                         proxim=valor;                        
@@ -24,9 +26,10 @@ public class TrobaMesProxim {
                 System.out.println("Introdueix un valor");
                 valor = Integer.parseInt(Entrada.readLine());
                 }
-                }
                 
         
         System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim);
 }
 }
+}
+
