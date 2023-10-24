@@ -10,7 +10,7 @@ public class TrobaMesProxim {
         
         if (ancora<=0){
                 System.out.println("Àncora no vàlida");  
-        }
+        } else {
         System.out.println("Introdueix un valor");        
         int valor = Integer.parseInt(Entrada.readLine());
         int proxim = Integer.MAX_VALUE;
@@ -23,8 +23,8 @@ public class TrobaMesProxim {
                 } 
                 System.out.println("Introdueix un valor");
                 valor = Integer.parseInt(Entrada.readLine());
+                System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim);
                 } 
-        System.out.println("El valor introduït més pròxim a " + ancora + " és " + proxim);
 }
 }
-
+}
