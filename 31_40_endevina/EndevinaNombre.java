@@ -20,7 +20,7 @@ public class EndevinaNombre {
                         System.out.println("És més petit que " + valor);
                         System.out.println("Introdueix un valor");
                         valor = Integer.parseInt(Entrada.readLine());
-                        } else if (valor < 0) {
+                        } else if (valor <= 0) {
                         System.out.println("Com a mínim 1");
                         System.out.println("Introdueix un valor");
                         valor = Integer.parseInt(Entrada.readLine());
