@@ -11,15 +11,15 @@ public class EndevinaNombre {
         valor = Integer.parseInt(Entrada.readLine());
         if (valor>0 && valor <=100){
                 while (valor != resultat)  {
-                        if (valor < resultat && (valor>0 && valor <=100) ){
+                        if (valor < resultat && (valor>=0 && valor <=100) ){
                         System.out.println("És més gran que " + valor);
                         System.out.println("Introdueix un valor");
                         valor = Integer.parseInt(Entrada.readLine());
-                        } else if (valor > resultat && (valor>0 && valor <=100)) {
+                        } else if (valor > resultat && (valor>=0 && valor <=100)) {
                         System.out.println("És més petit que " + valor);
                         System.out.println("Introdueix un valor");
                         valor = Integer.parseInt(Entrada.readLine());
-                        } else if (valor <= 0) {
+                        } else if (valor < 0) {
                         System.out.println("Com a mínim 1");
                         System.out.println("Introdueix un valor");
                         valor = Integer.parseInt(Entrada.readLine());
