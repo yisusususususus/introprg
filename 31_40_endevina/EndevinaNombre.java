@@ -12,7 +12,7 @@ public class EndevinaNombre {
         if (valor>0 && valor <=100){
                 while (valor != resultat)  {
                         if (valor < resultat && (valor>0 && valor <=100) ){
-                        System.out.println("És més gran, que " + valor);
+                        System.out.println("És més gran que " + valor);
                         System.out.println("Introdueix un valor");
                         valor = Integer.parseInt(Entrada.readLine());
                         } else if (valor > resultat && (valor>0 && valor <=100)) {
