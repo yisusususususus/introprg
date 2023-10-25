@@ -29,7 +29,7 @@ public class EndevinaNombre {
                         valor = Integer.parseInt(Entrada.readLine());
                         }        
         }
-        System.out.println("has encertat!");
+        System.out.println("Has encertat!");
        
     } 
 }
