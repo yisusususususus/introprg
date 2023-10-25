@@ -5,11 +5,12 @@
 public class EndevinaNombre {
     public static void main(String[] args) {
         System.out.println("Ves introduint enters entre 1 i 100 fins que encertis el que jo he pensat");
-        int valor = 0;
+        String valorNO;
         int resultat = 42; 
         System.out.println("Introdueix un valor");
-        valor = Integer.parseInt(Entrada.readLine());
-        if (valor>=0 && valor <=100){
+        valorNO = Entrada.readLine();
+        if (!valorNO.isEmpty()){
+                int valor = Integer.parseInt(valorNO);
                 while (valor != resultat)  {
                         if (valor < resultat && (valor>=1 && valor <=100) ){
                         System.out.println("És més gran que " + valor);
