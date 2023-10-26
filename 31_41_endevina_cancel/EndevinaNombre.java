@@ -44,7 +44,7 @@ public class EndevinaNombre {
         if (valor==resultat){
                 System.out.println("Has encertat!");
         } else if (valorNO.isEmpty() && valor != resultat) {
-                System.out.println("Cancel·lat");
+                System.out.println("Cancel·lat!");
         } 
         }
 }
