@@ -9,34 +9,43 @@ public class EndevinaNombre {
         int resultat = 42; 
         System.out.println("Introdueix un valor");
         valorNO = Entrada.readLine();
+        int valor;
+        if (valorNO.isEmpty()){
+        System.out.println("Cancel·lat");
+        }
         if (!valorNO.isEmpty()){
-                int valor = Integer.parseInt(valorNO);
-                while (valor != resultat)  {
-                        if (valor < resultat && (valor>=1 && valor <=100) ){
-                        System.out.println("És més gran que " + valor);
-                        System.out.println("Introdueix un valor");
-                        valor = Integer.parseInt(Entrada.readLine());
-                        } else if (valor > resultat && (valor>=1 && valor <=100)) {
-                        System.out.println("És més petit que " + valor);
-                        System.out.println("Introdueix un valor");
-                        valor = Integer.parseInt(Entrada.readLine());
-                        } else if (valor <= 0) {
-                        System.out.println("Com a mínim 1");
-                        System.out.println("Introdueix un valor");
-                        valor = Integer.parseInt(Entrada.readLine());
-                        } else if (valor > 100) {
-                        System.out.println("Com a màxim 100");
-                        System.out.println("Introdueix un valor");
-                        valor = Integer.parseInt(Entrada.readLine());
+                valor = Integer.parseInt(valorNO);
+                
+                while (!valorNO.isEmpty())  {
+                        valor = Integer.parseInt(valorNO);
+                        if (valor != resultat) {
+                                if (valor < resultat && (valor>=1 && valor <=100) ){
+                                        System.out.println("És més gran que " + valor);
+                                        System.out.println("Introdueix un valor");
+                                        valorNO = Entrada.readLine();
+                                } else if (valor > resultat && (valor>=1 && valor <=100)) {
+                                        System.out.println("És més petit que " + valor);
+                                        System.out.println("Introdueix un valor");
+                                        valorNO = Entrada.readLine();
+                                } else if (valor <= 0) {
+                                        System.out.println("Com a mínim 1");
+                                        System.out.println("Introdueix un valor");
+                                        valorNO = Entrada.readLine();
+                                } else if (valor > 100) {
+                                        System.out.println("Com a màxim 100");
+                                        System.out.println("Introdueix un valor");
+                                        valorNO = Entrada.readLine();
+                                }
+                        }else {
+                                valorNO="";
                         }        
         }
-        System.out.println("Has encertat!");
         
-        
-       
-    } 
-    else{
-        System.out.println("Cancel·lat!");
-       }
+        if (valor==resultat){
+                System.out.println("Has encertat!");
+        } else if (valorNO.isEmpty() && valor != resultat) {
+                System.out.println("Cancel·lat");
+        } 
+        }
 }
 }
