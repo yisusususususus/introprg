@@ -11,7 +11,7 @@ public class EndevinaNombre {
         valorNO = Entrada.readLine();
         int valor;
         if (valorNO.isEmpty()){
-        System.out.println("Cancel·lat");
+        System.out.println("Cancel·lat!");
         }
         if (!valorNO.isEmpty()){
                 valor = Integer.parseInt(valorNO);
