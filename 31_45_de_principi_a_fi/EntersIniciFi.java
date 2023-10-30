@@ -1,13 +1,19 @@
 /*
- * Programa que em diu els primers parells
- * el resultat sera la enumaració dels primers parells
+ * Programa que em diu els valors inicials i finals mitjançant salts fins arribar al final
+ * el resultat sera els salts que ha donat per arribar al numero final
  */
- public class PrimersParells {
+ public class EntersIniciFi {
     public static void main(String[] args) {
-        int numero = 2;         // variable de recorregut assignada al primer valor
-                while (numero <= 10) {  // condició de sortida en passar del darrer valor
-                System.out.println(numero);
-                numero = numero + 2;    // passem el número al següent
+        System.out.println("Valor inicial?");
+        int numero = Integer.parseInt(Entrada.readLine());
+        System.out.println("Valor final?");
+        int numero2 = Integer.parseInt(Entrada.readLine());
+        System.out.println("Salt?");
+        int salt = Integer.parseInt(Entrada.readLine());
+                while (numero <= numero2 && salt > 0 && (numero + salt) < numero2 ) {
+                        System.out.println(numero); 
+                        numero = numero + salt;
 }
+        System.out.println(numero);
 }
 }
