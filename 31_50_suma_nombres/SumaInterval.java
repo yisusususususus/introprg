@@ -9,7 +9,7 @@
         System.out.println("segon?");
         int segon = Integer.parseInt(Entrada.readLine());
         int suma = 0;
-        if (primer < segon) {
+        if (primer <= segon) {
                 for (int numero = 0;
                      primer <= segon;
                      primer++) {
@@ -17,7 +17,7 @@
                      System.out.println(numero + " + " + primer + " = " + suma);
                      numero = suma; 
                 }
-        } else if (segon < primer) {
+        } else if (segon <= primer) {
                 for (int numero = 0;
                      segon <= primer;
                      segon++) {
