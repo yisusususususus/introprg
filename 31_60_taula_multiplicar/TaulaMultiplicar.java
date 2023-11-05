@@ -16,7 +16,7 @@ public class TaulaMultiplicar {
                      numero++) {
                      multiplicar = numero * tercer;
                      System.out.println(numero + " x " + tercer + " = " + multiplicar);
-                     if (segon <= numero) {
+                     if (segon < numero) {
                      multiplicar2 = numero * quart;
                      System.out.println(numero + " x " + quart + " = " + multiplicar2);
                      }
