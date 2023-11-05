@@ -17,8 +17,6 @@
         }
         System.out.println();
         }
-        } else {
-        System.out.println("Valor inadequat");
-        }
+        } 
 }
 }
