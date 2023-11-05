@@ -1,6 +1,6 @@
 /*
- * Programa que em diu la suma d'uns intervals
- * el resultat sera la suma d'uns intervals
+ * Programa que em diu la mostra de intervals dins d'un rang d'inici a final
+ * el resultat sera la mostra d'uns intervals
  */
  public class MostraInterval {
     public static void main(String[] args) {
