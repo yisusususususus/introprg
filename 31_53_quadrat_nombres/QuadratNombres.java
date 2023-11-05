@@ -1,14 +1,24 @@
 /*
- * Programa que em diu la suma d'uns intervals
- * el resultat sera la suma d'uns intervals
+ * Programa que em diu un quadrat dels nombres que el dic
+ * el resultat sera un quadrat del nombre que li he dit
  */
  public class QuadratNombres {
     public static void main(String[] args) {
-        for (int linia=1; linia <= 5; linia++) {
-        for (int columna=1; columna <= 5; columna++) {
-        System.out.print(" " + columna);
+        System.out.println("Valor final?");
+        int final1 = Integer.parseInt(Entrada.readLine());
+        if (final1 >= 1 && final1 <= 9) {
+        for (int linia=1; 
+                linia <= final1; 
+                linia++) {
+        for (int columna=1; 
+                columna <= final1; 
+                columna++) {
+                System.out.print(" " + columna);
         }
         System.out.println();
-}
+        }
+        } else {
+        System.out.println("Valor inadequat");
+        }
 }
 }
