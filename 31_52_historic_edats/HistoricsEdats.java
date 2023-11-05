@@ -15,7 +15,7 @@
         if (edat >= 1) {
                 suma = any - edat;
                 System.out.println("El " + suma + " vau néixer");
-        if (edat >= 1){
+        if (edat >= 2){
                 suma++;
                 System.out.println("El " + suma + " teníeu " + resta + " any");
         }
