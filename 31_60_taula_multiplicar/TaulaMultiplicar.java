@@ -1,3 +1,7 @@
+/*
+ * Aquest programa es una taula de multiplicar
+ * El resultat sera una taula de multiplicar
+ */
 public class TaulaMultiplicar {
     public static void main(String[] args) {
         int inici = Integer.parseInt(Entrada.readLine());
