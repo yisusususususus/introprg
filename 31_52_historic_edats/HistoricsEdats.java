@@ -13,7 +13,6 @@
         int suma = 0;
         int resta = 1;
         if (edat >= 0 && any >= 0) {
-        System.out.println("Entrada incorrecta");
         if (edat >= 1) {
                 suma = any - edat;
                 System.out.println("El " + suma + " vau néixer");
@@ -30,8 +29,9 @@
                 System.out.println("Adéu " + nom);
         } else {
                 System.out.println("Adéu " + nom);
-          }
-
+        }
+        } else {
+                System.out.println("Entrada incorrecta");
         }
 }
 }
