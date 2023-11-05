@@ -12,7 +12,7 @@
         int any = Integer.parseInt(Entrada.readLine());
         int suma = 0;
         int resta = 1;
-        if (edat >= 0 && any >= 0 && nom.isBlank()) {
+        if (edat >= 0 && any >= 0 && nom.isEmpty()) {
         if (edat >= 1) {
                 suma = any - edat;
                 System.out.println("El " + suma + " vau néixer");
