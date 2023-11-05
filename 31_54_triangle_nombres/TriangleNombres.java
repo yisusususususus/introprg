@@ -10,7 +10,7 @@
         for (int linia=1; 
                 linia <= nombre; 
                 linia++) {
-        for (int columna=nombre; 
+        for (int columna=linia; 
                 columna > 0; 
                 columna--) {
                 System.out.print(" " + columna);
