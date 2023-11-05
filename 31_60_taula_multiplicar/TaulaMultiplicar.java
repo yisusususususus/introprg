@@ -14,19 +14,29 @@ public class TaulaMultiplicar {
                 for (int numero = inici;
                      numero <= segon;
                      numero++) {
-                     multiplicar = numero * tercer;
-                     System.out.println(numero + " x " + tercer + " = " + multiplicar);
-                     multiplicar2 = numero * quart;
-                     System.out.println(numero + " x " + quart + " = " + multiplicar2);
-                     
-                }
-        } else if (inici == segon) {
-              for (int numero = inici;
-                     numero <= segon;
-                     numero++) {
-                     multiplicar = numero * tercer;
-                     System.out.println(numero + " x " + tercer + " = " + multiplicar); 
-                }
+                     if (tercer < quart) {
+                        for (int numero1 = tercer;
+                        numero1 <= quart;
+                        numero1++) {
+                        multiplicar = numero * numero1;
+                        System.out.println(numero + " x " + numero1 + " = " + multiplicar);
+                        }     
+                        } else if (tercer >= quart) {
+                                for (int numero1 = quart;
+                                        numero1 <= tercer;
+                                        numero1++) {
+                                        multiplicar2 = numero * numero1;
+                                        System.out.println(numero + " x " + numero1 + " = " + multiplicar2);
+                        }
                 }       
+                }        
+} else if (inici == segon) {
+                        for (int numero = inici;
+                        numero <= segon;
+                        numero++) {
+                        multiplicar = numero * tercer;
+                        System.out.println(numero + " x " + tercer + " = " + multiplicar); 
+                }
+                }
 }
 }
