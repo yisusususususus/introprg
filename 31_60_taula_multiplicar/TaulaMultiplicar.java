@@ -10,17 +10,23 @@ public class TaulaMultiplicar {
         int quart = Integer.parseInt(args [3]);
         int multiplicar = 0;
         int multiplicar2 = 0;
-        if (inici <= segon) {
+        if (inici < segon) {
                 for (int numero = inici;
                      numero <= segon;
                      numero++) {
                      multiplicar = numero * tercer;
                      System.out.println(numero + " x " + tercer + " = " + multiplicar);
-                     if (segon < numero) {
                      multiplicar2 = numero * quart;
                      System.out.println(numero + " x " + quart + " = " + multiplicar2);
-                     }
+                     
                 }
-        }
-    }
+        } else if (segon < inici) {
+               for (int numero = inici;
+                     numero <= segon;
+                     numero++) {
+                     multiplicar = numero * tercer;
+                     System.out.println(numero + " x " + tercer + " = " + multiplicar); 
+                }
+        }       
+}
 }
