@@ -1,6 +1,6 @@
 /*
- * Programa que em diu la suma d'uns intervals
- * el resultat sera la suma d'uns intervals
+ * Programa que em diu la edat que té cada any desde que va neixer
+ * el resultat sera la edat que té desde que va neixer
  */
  public class HistoricsEdats {
     public static void main(String[] args) {
