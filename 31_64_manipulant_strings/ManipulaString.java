@@ -5,7 +5,7 @@ public class ManipulaString {
     public static void main(String[] args){
         System.out.println("Paraula?");
         String paraula = Entrada.readLine();
-        if (paraula.length() > 3) {
+        if (paraula.length() > 0) {
         // Mostra la longitud de la paraula (quantes lletres conté)
         System.out.println("La longitud és " + paraula.length());
 
