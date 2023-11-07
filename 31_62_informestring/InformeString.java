@@ -13,7 +13,7 @@ public class InformeString {
         
         System.out.println("\"" + principal + "\""+".length(): " + principal.length());
         System.out.println("\"" + principal + "\""+".startsWith(\""+ secundari + "\"): " + principal.startsWith(secundari));
-        System.out.println("\"" + principal + "\""+"\".endsWith(\""+ secundari + "\"): " + principal.endsWith(secundari));
+        System.out.println("\"" + principal + "\""+".endsWith(\""+ secundari + "\"): " + principal.endsWith(secundari));
         System.out.println("\"" + principal + "\""+".equals(\"" + secundari + "\"): " + principal.equals(secundari));
         System.out.println("\"" + principal + "\""+".equalsIgnoreCase(\"" + secundari + "\"): " + principal.equalsIgnoreCase(secundari));
         System.out.println("\"" + principal + "\""+".isBlank(): " + principal.isBlank());
