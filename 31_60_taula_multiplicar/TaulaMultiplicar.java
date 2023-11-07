@@ -27,16 +27,16 @@ public class TaulaMultiplicar {
                                         numero1++) {
                                         multiplicar2 = numero * numero1;
                                         System.out.println(numero + " x " + numero1 + " = " + multiplicar2);
-                        }
-                }       
+                                }
+                        }       
                 }        
-} else if (inici == segon) {
+        } else if (inici == segon) {
                         for (int numero = inici;
-                        numero <= segon;
-                        numero++) {
-                        multiplicar = numero * tercer;
-                        System.out.println(numero + " x " + tercer + " = " + multiplicar); 
-                }
-                }
+                                numero <= segon;
+                                numero++) {
+                                multiplicar = numero * tercer;
+                                System.out.println(numero + " x " + tercer + " = " + multiplicar); 
+                        }
+        }
 }
 }
