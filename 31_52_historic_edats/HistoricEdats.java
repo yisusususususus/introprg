@@ -20,9 +20,7 @@
                 suma++;
                 System.out.println("El " + suma + " teníeu " + resta + " any");
         }
-                for (int numero = 2;
-                     numero < edat;) {
-                     suma++; 
+                for (int numero = 2; numero < edat; suma++) { 
                      System.out.println("El " + suma + " teníeu " + numero + " anys");
                      numero++; 
                 }
