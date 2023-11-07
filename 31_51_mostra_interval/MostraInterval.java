@@ -9,16 +9,12 @@
         System.out.println("final?");
         int segon = Integer.parseInt(Entrada.readLine());
         if (inici <= segon) {
-                for (int numero = 0;
-                     inici <= segon;
-                     inici++) {
+                for (int numero = 0; inici <= segon; inici++) {
                      System.out.println(inici);
                      numero = inici; 
                 }
         } else if (inici >= segon) {
-                for (int numero = 0;
-                     inici >= segon;
-                     inici--) {
+                for (int numero = 0; inici >= segon; inici--) {
                      System.out.println(inici);
                      numero = inici; 
                 }         
