@@ -19,6 +19,7 @@
         if (edat >= 2){
                 suma++;
                 System.out.println("El " + suma + " teníeu " + resta + " any");
+                suma++;
         }
                 for (int numero = 2; numero < edat; suma++) { 
                      System.out.println("El " + suma + " teníeu " + numero + " anys");
