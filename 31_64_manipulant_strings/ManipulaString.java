@@ -5,10 +5,10 @@ public class ManipulaString {
     public static void main(String[] args){
         System.out.println("Paraula?");
         String paraula = Entrada.readLine();
-        if (paraula.length() >= 1) {
+        if (paraula.length() > 1) {
         // Mostra la longitud de la paraula (quantes lletres conté)
         System.out.println("La longitud és " + paraula.length());
-
+        
         // Mostra la segona lletra de la paraula
         System.out.println("La segona lletra és '" + paraula.charAt(1)+"'");
 
@@ -40,6 +40,11 @@ public class ManipulaString {
         // minúscules.  (ex. si la paraula és «Nekane» mostrarà «Enek»)
         char quint = paraula.charAt(paraula.length() - 1);
         System.out.println("La composició de quatre corregint majúscules és \"" + Character.toUpperCase(quint) + Character.toLowerCase(primer) + Character.toLowerCase(segon) + Character.toLowerCase(tercer)+"\"");
+        } else {
+        System.out.println("La longitud és " + paraula.length());
+        System.out.println("La darrera lletra és '" + paraula.charAt(0)+"'");
+        System.out.println("La paraula en majúscules és \"" + paraula.toUpperCase()+"\"");
+        
         }
     }
 }
