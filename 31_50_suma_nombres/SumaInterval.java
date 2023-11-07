@@ -10,17 +10,13 @@
         int segon = Integer.parseInt(Entrada.readLine());
         int suma = 0;
         if (primer <= segon) {
-                for (int numero = 0;
-                     primer <= segon;
-                     primer++) {
+                for (int numero = 0; primer <= segon; primer++) {
                      suma = suma + primer;
                      System.out.println(numero + " + " + primer + " = " + suma);
                      numero = suma; 
                 }
         } else if (segon <= primer) {
-                for (int numero = 0;
-                     segon <= primer;
-                     segon++) {
+                for (int numero = 0; segon <= primer; segon++) {
                      suma = suma + segon;
                      System.out.println(numero + " + " + segon + " = " + suma);
                      numero = suma; 
