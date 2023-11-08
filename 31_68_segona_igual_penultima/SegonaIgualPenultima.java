@@ -9,8 +9,6 @@ public class SegonaIgualPenultima {
        while (!texto.isBlank()) {
             char segona = texto.charAt(1);
             char penultim = texto.charAt(texto.length() - 2);
-            System.out.println("Segona igual a penúltima");
-            texto = Entrada.readLine();
             if (segona == penultim) {
             System.out.println("Segona igual a penúltima");
 
