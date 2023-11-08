@@ -4,16 +4,16 @@
  */
 public class LloroAcabaLletra {
     public static void main(String[] args) {
-        System.out.println("El lloro pregunta paraula que finalitzi per vocal en minúscules");
+        System.out.println("El lloro pregunta paraula que finalitzi per lletra no vocal");
         String lloro = Entrada.readLine();
        while (!lloro.isBlank()) {
             char vocal = lloro.charAt(lloro.length() - 1);
             if (vocal != ('a') && vocal != ('e') && vocal != ('i') && vocal != ('o') && vocal != ('u') && vocal != ('A') && vocal != ('E') && vocal != ('I') && vocal != ('O') && vocal != ('U') && vocal != ('!')) {
             System.out.println("El lloro diu: " + lloro);
-            System.out.println("El lloro pregunta paraula que finalitzi per vocal en minúscules");
+            System.out.println("El lloro pregunta paraula que finalitzi per lletra no vocal");
             lloro = Entrada.readLine();
             } else {
-                System.out.println("El lloro pregunta paraula que finalitzi per vocal en minúscules");
+                System.out.println("El lloro pregunta paraula que finalitzi per lletra no vocal");
                 lloro = Entrada.readLine();
             }   
         } 
