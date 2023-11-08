@@ -8,15 +8,16 @@
         int primer = Integer.parseInt(Entrada.readLine());
         System.out.println("segon?");
         int segon = Integer.parseInt(Entrada.readLine());
-        int suma = 0;
         if (primer <= segon) {
                 for (int numero = 0; primer <= segon; primer++) {
+                     int suma = 0;
                      suma = suma + primer;
                      System.out.println(numero + " + " + primer + " = " + suma);
                      numero = suma; 
                 }
         } else if (segon <= primer) {
                 for (int numero = 0; segon <= primer; segon++) {
+                     int suma = 0;
                      suma = suma + segon;
                      System.out.println(numero + " + " + segon + " = " + suma);
                      numero = suma; 

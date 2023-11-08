@@ -8,6 +8,9 @@ public class LloroVocalMinuscules {
         String lloro = Entrada.readLine();
        while (!lloro.isBlank()) {
             if (lloro.toLowerCase() == lloro) {
+            char a = lloro.charAt(0);
+            char e = lloro.charAt(0);
+            if (Character.isLetter(a) && Character.isLetter(e)) {
             System.out.println("El lloro diu: " + lloro);
             System.out.println("El lloro pregunta paraula que comenci amb vocal en minúscules");
             lloro = Entrada.readLine();
@@ -15,6 +18,7 @@ public class LloroVocalMinuscules {
                 System.out.println("El lloro pregunta paraula que comenci amb vocal en minúscules");
                 lloro = Entrada.readLine();
             }   
+        }
         } 
          System.out.println("Adéu");
     }
