@@ -12,8 +12,8 @@
         if (primer <= segon) {
                 for (int numero = 0; primer <= segon; primer++) {
                      suma = suma + primer;
-                     System.out.println(numero + " + " + primer + " = " + suma);
-                     numero = suma; 
+                     System.out.println(numero + " + " + primer + " = " + suma); 
+                     numero = suma;
                 }
         } else if (segon <= primer) {
                 for (int numero = 0; segon <= primer; segon++) {
