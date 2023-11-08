@@ -8,7 +8,7 @@ public class LloroAcabaLletra {
         String lloro = Entrada.readLine();
        while (!lloro.isBlank()) {
             char vocal = lloro.charAt(lloro.length() - 1);
-            if (vocal != ('a') && vocal != ('e') && vocal != ('i') && vocal != ('o') && vocal != ('u') && vocal != ('A') && vocal != ('E') && vocal != ('I') && vocal != ('O') && vocal != ('U') && vocal != ('!')) {
+            if (vocal != ('a') && vocal != ('e') && vocal != ('i') && vocal != ('o') && vocal != ('u') && vocal != ('A') && vocal != ('E') && vocal != ('I') && vocal != ('O') && vocal != ('U') &&  vocal != ('!') && vocal != ('.') && vocal != ('?')) {
             System.out.println("El lloro diu: " + lloro);
             System.out.println("El lloro pregunta paraula que finalitzi per lletra no vocal");
             lloro = Entrada.readLine();
