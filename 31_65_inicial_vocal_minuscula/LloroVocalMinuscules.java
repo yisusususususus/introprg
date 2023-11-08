@@ -17,6 +17,9 @@ public class LloroVocalMinuscules {
                 System.out.println("El lloro pregunta paraula que comenci amb vocal en minúscules");
                 lloro = Entrada.readLine();
             }   
+        } else {
+                System.out.println("El lloro pregunta paraula que comenci amb vocal en minúscules");
+                lloro = Entrada.readLine();
         }
         } 
          System.out.println("Adéu");
