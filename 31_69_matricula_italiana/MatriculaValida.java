@@ -16,11 +16,11 @@ public class MatriculaValida {
                 char septim = matricula.charAt(6);
                 if (Character.toUpperCase(primer) == primer) {
                 if (Character.isLetter(primer) == true) {
-                if (primer != ('I') && primer != ('O') && primer != ('Q') && primer != ('U')) {
+                if (primer != ('I') && primer != ('O') && primer != ('Q') && primer != ('U') && primer != ('À') && primer != ('Ñ') && primer != ('ß')) {
                 //System.out.println("És una matrícula italiana vàlida");
                 if (Character.toUpperCase(segon) == segon) {
                 if (Character.isLetter(segon) == true) {
-                if (segon != ('I') && segon != ('O') && segon != ('Q') && segon != ('U')) {
+                if (segon != ('I') && segon != ('O') && segon != ('Q') && segon != ('U') && segon != ('À') && segon != ('Ñ') && segon != ('ß')) {
                 //System.out.println("És una matrícula italiana vàlida");
                 if (Character.isLetter(tercer) == false) {
                 if (tercer == ('0') || tercer == ('1') || tercer == ('2')  || tercer == ('3') || tercer == ('4') || tercer == ('5') || tercer == ('6')  || tercer == ('7') || tercer == ('8') || tercer == ('9')) {
@@ -33,11 +33,11 @@ public class MatriculaValida {
                 //System.out.println("És una matrícula italiana vàlida");
                 if (Character.toUpperCase(sext) == sext) {
                 if (Character.isLetter(sext) == true) {
-                if (sext != ('I') && sext != ('O') && sext != ('Q') && sext != ('U')) {
+                if (sext != ('I') && sext != ('O') && sext != ('Q') && sext != ('U') && sext != ('À') && sext != ('Ñ') && sext != ('ß')) {
                 //System.out.println("És una matrícula italiana vàlida");
                 if (Character.toUpperCase(septim) == septim) {
                 if (Character.isLetter(septim) == true) {
-                if (septim != ('I') && septim != ('O') && septim != ('Q') && septim != ('U')) {
+                if (septim != ('I') && septim != ('O') && septim != ('Q') && septim != ('U') && septim != ('À') && septim != ('Ñ') && septim != ('ß')) {
                         System.out.println("És una matrícula italiana vàlida");
                 } else {
                         System.out.println("No és una matrícula italiana vàlida");
