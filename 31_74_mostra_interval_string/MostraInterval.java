@@ -22,5 +22,11 @@ public class MostraInterval {
                         System.out.println(posicion);
                         }
                 }
+                if (-texto.length() <= inici) {
+                        for (int palabra = inici; palabra >= finall; palabra -=1) {
+                        char posicion = texto.charAt(palabra);
+                        System.out.println(posicion);
+                        }
+                }
     }
 }
