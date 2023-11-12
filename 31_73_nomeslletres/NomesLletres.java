@@ -9,7 +9,7 @@ public class NomesLletres {
         if (!texto.isBlank()) {
         for (int suma = 0; suma < texto.length(); suma++) {
         char palabra = texto.charAt(suma);
-                if (Character.isLetter(palabra) && texto.length()-1!=suma) {
+                if (Character.isLetter(palabra) && texto.length()-2!=suma) {
                 System.out.print(palabra + ", ");
                 } 
                 else if (Character.isLetter(palabra)) {
