@@ -7,7 +7,6 @@ public class NomesLletres {
         System.out.println("Text?");
         String texto = Entrada.readLine();
         String texto2 = texto.replaceAll("!}?)", "");
-        if (!texto2.isBlank()) {
         for (char pos = 0; texto2.length()-1>=pos; pos++) {
                 if (Character.isLetter(texto2.charAt(pos))==true) {
                         if (texto2.length()-1 == pos){
@@ -16,7 +15,6 @@ public class NomesLletres {
                 } else {
                 System.out.print(texto2.charAt(pos) + ", ");
                 }  
-        }
         }
         System.out.println("");
     }
