@@ -8,15 +8,16 @@ public class NomesLletres {
         String texto = Entrada.readLine();
         String texto2 = texto.replaceAll("!}?)", "");
         if (!texto2.isBlank()) {
-        for (int suma = 0; suma < texto2.length(); suma++) {
-        char palabra = texto2.charAt(suma);
-                if (Character.isLetter(palabra) && texto2.length()-1!=suma) {
-                System.out.print(palabra + ", ");
-                }
-                else if (Character.isLetter(palabra)) {
-                System.out.print(palabra);
+        for (char pos = 0; texto2.length()-1>=pos; pos++) {
+                if (Character.isLetter(texto2.charAt(pos))==true) {
+                        if (texto2.length()-1 == pos){
+                        System.out.print(texto2.charAt(pos));
+                        }
+                } else {
+                System.out.print(texto2.charAt(pos) + ", ");
                 }  
         }
         }
+        //System.out.println("");
     }
 }
