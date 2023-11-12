@@ -1,0 +1,25 @@
+/*
+ * Programa que et posa nomes les lletres entre comes
+ * el resultat les lletres entre comes
+ */
+public class MostraInterval {
+    public static void main(String[] args) {
+        System.out.println("text?");
+        String texto = Entrada.readLine();
+        System.out.println("inici?");
+        int inici = Integer.parseInt(Entrada.readLine());
+        System.out.println("final?");
+        int finall = Integer.parseInt(Entrada.readLine());
+                if (inici < finall) {
+                        for (int palabra = inici; palabra <= finall; palabra +=1) {
+                        char posicion = texto.charAt(palabra);
+                        System.out.println(posicion);
+                        }
+                } else if (finall < inici) {
+                        for (int palabra = inici; palabra <= finall; palabra -=1) {
+                        char posicion = texto.charAt(palabra);
+                        System.out.println(posicion);
+                        }
+                }
+    }
+}
