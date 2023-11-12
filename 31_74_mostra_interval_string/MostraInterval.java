@@ -10,18 +10,6 @@ public class MostraInterval {
         int inici = Integer.parseInt(Entrada.readLine());
         System.out.println("final?");
         int finall = Integer.parseInt(Entrada.readLine());
-                if (inici < finall) {
-                        for (int palabra = inici; palabra <= finall; palabra +=1) {
-                        char posicion = texto.charAt(palabra);
-                        System.out.println(posicion);
-                        }
-                } 
-                if (inici > finall) {
-                        for (int palabra = inici; palabra >= finall; palabra -=1) {
-                        char posicion = texto.charAt(palabra);
-                        System.out.println(posicion);
-                        }
-                }
                 if (inici < 0 && inici < finall) {
                         inici = 0;
                         for (int palabra = inici; palabra <= finall; palabra +=1) {
@@ -31,6 +19,18 @@ public class MostraInterval {
                 }
                 if (inici > 0 && inici < finall) {
                         for (int palabra = inici; palabra <= finall; palabra +=1) {
+                        char posicion = texto.charAt(palabra);
+                        System.out.println(posicion);
+                        }
+                }
+                if (inici < finall) {
+                        for (int palabra = inici; palabra <= finall; palabra +=1) {
+                        char posicion = texto.charAt(palabra);
+                        System.out.println(posicion);
+                        }
+                } 
+                if (inici > finall) {
+                        for (int palabra = inici; palabra >= finall; palabra -=1) {
                         char posicion = texto.charAt(palabra);
                         System.out.println(posicion);
                         }
