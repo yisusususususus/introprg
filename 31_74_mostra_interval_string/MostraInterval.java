@@ -23,7 +23,7 @@ public class MostraInterval {
                         System.out.println(posicion);
                         }
                 }
-                if (inici > finall && inici >= texto.length()-1) {
+                if (inici > finall && inici > texto.length()-1) {
                         inici = texto.length()-1;
                         for (int palabra = inici; palabra >= finall; palabra -=1) {
                         char posicion = texto.charAt(palabra);
