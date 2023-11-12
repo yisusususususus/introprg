@@ -24,10 +24,11 @@ public class MostraInterval {
                         }
                 }
                 if (inici > finall) {
-                        if (inici >= texto.length())
+                        if (inici >= texto.length()) {
                         for (int palabra = inici; palabra >= finall; palabra -=1) {
                         char posicion = texto.charAt(palabra);
                         System.out.println(posicion);
+                        }
                         }
                 }
     }
