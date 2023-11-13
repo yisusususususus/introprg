@@ -28,9 +28,9 @@ public class MostraInterval {
                         System.out.println(texto.charAt(i));
                         }
                 }
-                if (inici>=finall) {
-                        for (int i = inici; i >= finall; i--){
-                        System.out.println(texto.charAt(i));
+                else if (inici>=finall) {
+                        for (int v = inici; v >= finall; v--){
+                        System.out.println(texto.charAt(v));
                         }
                 }
     }
