@@ -1,6 +1,6 @@
 /*
- * Programa que et posa nomes les lletres entre comes
- * el resultat les lletres entre comes
+ * Programa que et diu unes paraules depenent del rang que li posis
+ * el resultat sera les paraules del rang indicat
  */
 public class MostraInterval {
     public static void main(String[] args) {
