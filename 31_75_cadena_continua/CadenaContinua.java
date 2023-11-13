@@ -11,8 +11,7 @@ public class CadenaContinua {
         int nombre = Integer.parseInt(Entrada.readLine());
                 if (nombre < texto.length()) {
                         for (int i = 0; i < nombre-1; i++) {
-                        char letra = texto.charAt(i % texto.length());
-                        System.out.println(letra);
+                        System.out.println(i);
                         }
                 } else if (nombre >= texto.length()) {
                         for (int i = 0; i >= nombre-1; i++) {
