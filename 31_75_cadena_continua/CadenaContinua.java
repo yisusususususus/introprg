@@ -6,7 +6,7 @@ public class CadenaContinua {
     public static void main(String[] args) {
         System.out.println("Text?");
         String texto = Entrada.readLine();
-        if (!texto.isBlank() && !texto.isEmpty()) {
+        if (texto.isBlank() && texto.isEmpty()) {
         System.out.println("error");
        }else  {
                 System.out.println("Nombre?");
