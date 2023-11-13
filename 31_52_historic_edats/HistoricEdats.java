@@ -21,9 +21,9 @@
                 System.out.println("El " + suma + " teníeu " + resta + " any");
                 suma++;
         }
-                for (int numero = 2; numero < edat; suma++) { 
+                for (int numero = 2; numero < edat; numero++) { 
                      System.out.println("El " + suma + " teníeu " + numero + " anys");
-                     numero++; 
+                     suma++; 
                 }
                 System.out.println("Adéu " + nom);
         } else {
