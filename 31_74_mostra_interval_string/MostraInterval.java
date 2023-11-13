@@ -14,14 +14,14 @@ public class MostraInterval {
                 if (inici<0) {
                         inici=0;
                 }
-                else if (inici>=texto.length()) {
-                        inici=(texto.length()-1);
+                if (inici>=texto.length()) {
+                        inici=texto.length()-1;
                 }
-                else if (finall<0) {
+                if (finall<0) {
                         finall=0;
                 }
-                else if (inici>=texto.length()) {
-                        finall=(texto.length()-1);
+                if (inici>=texto.length()) {
+                        finall=texto.length()-1;
                 }
                 if (inici<finall) {
                         for (int i = inici; i <= finall; i++){
