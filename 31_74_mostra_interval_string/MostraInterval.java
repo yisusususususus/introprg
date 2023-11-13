@@ -20,7 +20,7 @@ public class MostraInterval {
                 if (finall<0) {
                         finall=0;
                 }
-                if (inici>=texto.length()) {
+                if (finall>=texto.length()) {
                         finall=(texto.length()-1);
                 }
                 if (inici<finall) {
@@ -28,9 +28,9 @@ public class MostraInterval {
                         System.out.println(texto.charAt(i));
                         }
                 }
-                else if (inici>=finall) {
-                        for (int v = inici; v >= finall; v--){
-                        System.out.println(texto.charAt(v));
+                if (inici>=finall) {
+                        for (int i = inici; i >= finall; i--){
+                        System.out.println(texto.charAt(i));
                         }
                 }
     }
