@@ -15,13 +15,13 @@ public class MostraInterval {
                         inici=0;
                 }
                 if (inici>=texto.length()) {
-                        inici=texto.length()-1;
+                        inici=(texto.length()-1);
                 }
                 if (finall<0) {
                         finall=0;
                 }
                 if (inici>=texto.length()) {
-                        finall=texto.length()-1;
+                        finall=(texto.length()-1);
                 }
                 if (inici<finall) {
                         for (int i = inici; i <= finall; i++){
