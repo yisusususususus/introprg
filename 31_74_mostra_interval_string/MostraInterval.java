@@ -10,30 +10,27 @@ public class MostraInterval {
         int inici = Integer.parseInt(Entrada.readLine());
         System.out.println("final?");
         int finall = Integer.parseInt(Entrada.readLine());
-                if (inici < 0 && inici < finall) {
-                        inici = 0;
-                        for (int palabra = inici; palabra <= finall; palabra +=1) {
-                        char posicion = texto.charAt(palabra);
-                        System.out.println(posicion);
+        
+                if (inici<0) {
+                        inici=0;
+                }
+                else if (inici>texto.length()) {
+                        inici=texto.length()-1;
+                }
+                if (finall<0) {
+                        finall=0;
+                }
+                else if (inici>texto.length()) {
+                        finall=texto.length()-1;
+                }
+                if (inici<finall) {
+                        for (int i = inici; i <= finall; i++){
+                        System.out.println(texto.charAt(i));
                         }
                 }
-                if (inici > 0 && inici < finall) {
-                        for (int palabra = inici; palabra <= finall; palabra +=1) {
-                        char posicion = texto.charAt(palabra);
-                        System.out.println(posicion);
-                        }
-                }
-                if (inici > finall && inici > texto.length()-1) {
-                        inici = texto.length()-1;
-                        for (int palabra = inici; palabra >= finall; palabra -=1) {
-                        char posicion = texto.charAt(palabra);
-                        System.out.println(posicion);
-                        }
-                }
-                if (inici >= texto.length() && inici > finall) {
-                        for (int palabra = inici; palabra <= finall; palabra -=1) {
-                        char posicion = texto.charAt(palabra);
-                        System.out.println(posicion);
+                if (inici>=finall) {
+                        for (int i = inici; i >= finall; i--){
+                        System.out.println(texto.charAt(i));
                         }
                 }
     }
