@@ -9,17 +9,18 @@
         System.out.println("segon?");
         int segon = Integer.parseInt(Entrada.readLine());
         int suma = 0;
+        int valor = 0;
         if (primer <= segon) {
-                for (int numero = 0; primer <= segon; primer++) {
-                     suma = suma + primer;
-                     System.out.println(numero + " + " + primer + " = " + suma); 
-                     numero = suma;
+                for (int numero = primer; numero <= segon; numero++) {
+                     suma = suma + numero;
+                     System.out.println(valor + " + " + numero + " = " + suma); 
+                     valor = suma;
                 }
         } else if (segon <= primer) {
-                for (int numero = 0; segon <= primer; segon++) {
-                     suma = suma + segon;
-                     System.out.println(numero + " + " + segon + " = " + suma);
-                     numero = suma; 
+                for (int numero = segon; numero <= primer; numero++) {
+                     suma = suma + numero;
+                     System.out.println(valor + " + " + numero + " = " + suma);
+                     valor = suma; 
                 }        
         }
 }
