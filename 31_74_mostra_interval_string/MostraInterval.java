@@ -17,7 +17,7 @@ public class MostraInterval {
                 else if (inici>=texto.length()) {
                         inici=(texto.length()-1);
                 }
-                if (finall<0) {
+                else if (finall<0) {
                         finall=0;
                 }
                 else if (inici>=texto.length()) {
