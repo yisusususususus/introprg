@@ -10,7 +10,7 @@
         public static void main(String[] args) {
 
             int numeroPensat = 42;   // guardarà el número pensat
-            int numero;         // guardarà els càlculs intermitjos
+            int numero = numeroPensat*3;         // guardarà els càlculs intermitjos
 
             // pensa un número
             numeroPensat = Integer.parseInt(args[0]);
