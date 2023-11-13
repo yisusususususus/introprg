@@ -10,7 +10,10 @@ public class CadenaContinua {
         System.out.println("Nombre?");
         int nombre = Integer.parseInt(Entrada.readLine());
                 if (nombre < texto.length()) {
-                        System.out.println("");
+                        for (int i = 0; i < nombre-1; i++) {
+                        char letra = texto.charAt(i % texto.length());
+                        System.out.println(letra);
+                        }
                 } else if (nombre >= texto.length()) {
                         for (int i = 0; i >= nombre-1; i++) {
                         char letra = texto.charAt(i % texto.length());
