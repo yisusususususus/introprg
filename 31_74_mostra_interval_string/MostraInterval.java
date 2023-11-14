@@ -9,8 +9,7 @@ public class MostraInterval {
         System.out.println("inici?");
         int inici = Integer.parseInt(Entrada.readLine());
         System.out.println("final?");
-        int finall = Integer.parseInt(Entrada.readLine());
-        
+        int finall = Integer.parseInt(Entrada.readLine());       
                 if (inici<0) {
                         inici=0;
                 }
