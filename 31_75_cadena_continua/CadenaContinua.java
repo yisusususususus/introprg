@@ -14,8 +14,7 @@ public class CadenaContinua {
                                 for (int i = 0; i <= nombre-1; i++) {
                                 char letra = texto.charAt(i % texto.length());
                                 System.out.print(letra);
-                                }
-                        
+                                }                        
                 }
         
     }
