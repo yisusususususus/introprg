@@ -6,9 +6,7 @@ public class ConteDarrer {
     public static void main(String[] args){
         System.out.println("Introdueix texts (enter sol per finalitzar)");
         String texto = Entrada.readLine();
-        boolean conte = true;
-        
-        
+        boolean conte = true; 
         if (!texto.isBlank()) {
                 texto= texto.toLowerCase();
                 char ultima = texto.charAt(texto.length()-1);
@@ -23,8 +21,7 @@ public class ConteDarrer {
                                         ultima = texto.charAt(texto.length()-1);
                                         break;
                                 }else {
-                                        conte = false;
-                                        
+                                        conte = false;   
                                 }
                         }       
                   
@@ -34,7 +31,5 @@ public class ConteDarrer {
         else{
                 System.out.println("Adéu");
         }
-        
         }
 }
-
