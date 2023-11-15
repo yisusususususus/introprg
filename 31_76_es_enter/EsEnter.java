@@ -17,13 +17,13 @@ public class EsEnter {
                     System.out.println("No és enter");
                 } else if (Character.isLetter(com1) == false) {
                     System.out.println("No és enter");
-                }  
-                if (nombre1.length() > 1) {
-                        char com2 = nombre1.charAt(2);
-                        if (Character.isLetter(com2)) {
-                        System.out.println("No és enter");
+                } else if (nombre1.length() > 2) { 
+                char com2 = nombre1.charAt(2); 
+                
+                if (Character.isDigit(com2)) {
+                        System.out.println("És enter");
                         }
-                }
+                } 
                 nombre1 = Entrada.readLine();
                 if (!nombre1.isEmpty()) {
                     com = nombre1.charAt(0);
