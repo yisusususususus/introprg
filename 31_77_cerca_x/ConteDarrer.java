@@ -12,7 +12,8 @@ public class ConteDarrer {
                 char ultima = texto.charAt(texto.length()-1);
                 while (conte) {
                         System.out.println("bé");
-                        texto = Entrada.readLine();               
+                        texto = Entrada.readLine(); 
+                        texto= texto.toLowerCase();              
                 for (int i = 0; i <= texto.length(); i++) {
                         if (texto.charAt(i) == ultima) {
                         conte = true;
