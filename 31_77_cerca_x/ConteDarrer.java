@@ -25,8 +25,9 @@ public class ConteDarrer {
                         }
                 }
                 }
-        }
         System.out.println("Adéu");
+        }
+        
         }
     }
 
