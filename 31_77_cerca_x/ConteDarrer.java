@@ -14,6 +14,7 @@ public class ConteDarrer {
                         System.out.println("bé");
                         texto = Entrada.readLine(); 
                         texto= texto.toLowerCase();              
+                
                 for (int i = 0; i <= texto.length(); i++) {
                         if (texto.charAt(i) == ultima) {
                         conte = true;
@@ -26,6 +27,8 @@ public class ConteDarrer {
                 }
                 }
         System.out.println("Adéu");
+        }else{
+                System.out.println("Adéu");
         }
         
         }
