@@ -21,13 +21,12 @@ public class ConteDarrer {
                         break;
                         } else {
                         conte = false;
-                        System.out.println("Adéu");
-                        break;
+              
                         }
                 }
                 }
-        } else {
+        }
         System.out.println("Adéu");
         }
     }
-}
+
