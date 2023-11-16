@@ -10,9 +10,7 @@ public class Endevina {
         valorNO = Entrada.readLine();
         boolean nombre = true;
         int valorSI;
-                if (valorNO.isEmpty()){
-                System.out.println("Cancel·lat!");
-                }
+                if (!valorNO.isEmpty()){
                         while (nombre) {
                                 if (Character.isDigit(valorNO.charAt(0)) == true || valorNO.charAt(0) == '-') {
                                 valorSI = Integer.parseInt(valorNO);
@@ -38,6 +36,9 @@ public class Endevina {
                                 } else {
                                 nombre = false;
                                 System.out.println("Cancel·lat!");
-                                }                                   
+                                }
+                } else {
+                System.out.println("Cancel·lat!");
+                }                   
         } 
 }
