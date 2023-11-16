@@ -22,7 +22,7 @@ public class Endevina {
                                         System.out.println("Fora de rang");
                                         
                                         } else if (valorSI == resultat) {
-                                        System.out.println("Has encertat!");
+                                        System.out.println("Encertat!");
                                         break;
                                         } 
                                 } else {
