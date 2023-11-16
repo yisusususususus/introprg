@@ -20,6 +20,7 @@ public class Endevina {
                                         System.out.println("Massa gran");
                                         } else if (valorSI <= 0 || valorSI > 100) {
                                         System.out.println("Fora de rang");
+                                        
                                         } else if (valorSI == resultat) {
                                         System.out.println("Has encertat!");
                                         break;
@@ -28,7 +29,7 @@ public class Endevina {
                                 System.out.println("Només nombres");
                                 nombre = true;
                                 }
-                                }
+                        
                                 System.out.println("Nombre?");
                                 valorNO = Entrada.readLine();
                                 if (!valorNO.isEmpty()){
@@ -37,6 +38,7 @@ public class Endevina {
                                 nombre = false;
                                 System.out.println("Cancel·lat!");
                                 }
+                        }
                 } else {
                 System.out.println("Cancel·lat!");
                 }                   
