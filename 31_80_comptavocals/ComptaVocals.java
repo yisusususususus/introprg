@@ -19,7 +19,7 @@ public class ComptaVocals {
                 }
                         System.out.println(cuenta);
                 } else {
-                System.out.println("");
+                System.out.println("0");
                 }
     }
 }
