@@ -5,25 +5,45 @@
 public class EsEnter {
     public static void main(String[] args) {
         System.out.println("Introdueix texts (enter sol per finalitzar)");
-        String nombre = Entrada.readLine();
-        boolean enter = true;
-        if (!nombre.isBlank()) {
-                String nombre1 = nombre.strip();
-                while (enter) {
-                        for (int i = 0; i < nombre.length(); i++) {
-                                if (Character.isDigit(nombre.charAt(i)) || (i == 0 && nombre.charAt(i) == '+' || nombre.charAt(i) == '-')) {
-                                System.out.println("És enter");
-                                }
-                                else {
-                                enter = false; 
-                                System.out.println("No és enter");
-                                break;
-                                }
-                        }
-                        break;
+        String text = Entrada.readLine();
+        boolean correcte = false;
+        boolean caracter = false;
+        boolean lletra = false;
+        int simbol = 0;
+        while (!text.isEmpty() && !text.isBlank()) {
+            String text2 = text.strip();         
+            for (int i =0; i < text2.length(); i++) {
+                char letra = text2.charAt(i);
+                if (Character.isLetter(letra)) { 
+                    lletra = true; 
                 }
-        } else {
-                System.out.println("Adéu");
-        }
-}
+                else if (letra == '+' || letra == '-') {       
+                        simbol +=  1;
+                        if (simbol > 1) {
+                            caracter = true;    
+                        }
+                    }
+                else if (text2.isBlank()) {
+                    correcte = false;
+                }
+                else {
+                correcte = true;
+                }                
+                }  
+             if (caracter == true) {
+                System.out.println ("No és enter");
+             } else if (lletra == true) {
+                System.out.println ("No és enter");
+             } else if (correcte == false) {
+                System.out.println ("No és enter");
+             } else {
+                System.out.println ("És enter");
+                }
+             text = Entrada.readLine();
+             caracter = false;
+             lletra = false;
+             correcte = false;             
+        }                   
+        System.out.println("Adéu");  
+    }
 }
