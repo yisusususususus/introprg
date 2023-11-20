@@ -5,34 +5,25 @@
 public class EsEnter {
     public static void main(String[] args) {
         System.out.println("Introdueix texts (enter sol per finalitzar)");
-        String nombre1 = Entrada.readLine();
-        if (!nombre1.isEmpty()) {
-            String nombre = nombre1.strip();
-            char com = nombre1.charAt(0);
-            char com1 = nombre1.charAt(1);
-            while (!nombre1.isEmpty()) {
-                if (Character.isDigit(com1)) {
-                    System.out.println("És enter");
-                } else if (Character.isLetter(com1)) {
-                    System.out.println("No és enter");
-                } else if (Character.isLetter(com1) == false) {
-                    System.out.println("No és enter");
-                } else if (nombre1.length() > 2) { 
-                char com2 = nombre1.charAt(2); 
-                
-                if (Character.isDigit(com2)) {
-                        System.out.println("És enter");
+        String nombre = Entrada.readLine();
+        boolean enter = true;
+        if (!nombre.isBlank()) {
+                String nombre1 = nombre.strip();
+                while (enter) {
+                        for (int i = 0; i < nombre.length(); i++) {
+                                if (Character.isDigit(nombre.charAt(i)) || (i == 0 && nombre.charAt(i) == '+' || nombre.charAt(i) == '-')) {
+                                System.out.println("És enter");
+                                }
+                                else {
+                                enter = false; 
+                                System.out.println("No és enter");
+                                break;
+                                }
                         }
-                } 
-                nombre1 = Entrada.readLine();
-                if (!nombre1.isEmpty()) {
-                    com = nombre1.charAt(0);
-                    com1 = nombre1.charAt(1);
-                } 
-            }
-            System.out.println("Adéu");
+                        break;
+                }
         } else {
-            System.out.println("Adéu");
+                System.out.println("Adéu");
         }
-    }
+}
 }
