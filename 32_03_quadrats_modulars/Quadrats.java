@@ -1,10 +1,10 @@
 /* Programa que dibuixa un quadrat de 5x5 */
 public class Quadrats {
     public static void main(String[] args) {
-        dibuixaQuadrat();
+        dibuixaQuadrats();
     }
     
-    public static void dibuixaQuadrat() {
+    public static void dibuixaQuadrats() {
         //perque et demani quants quadrats vols
         System.out.println("Quants?");
         int quant = Integer.parseInt(Entrada.readLine());
