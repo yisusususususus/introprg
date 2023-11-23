@@ -4,7 +4,7 @@ public class Quadrats {
         dibuixaQuadrat();
     }
     
-    public static void dibuixaQuadrat () {
+    public static void dibuixaQuadrat() {
         //perque et demani quants quadrats vols
         System.out.println("Quants?");
         int quant = Integer.parseInt(Entrada.readLine());
