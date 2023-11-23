@@ -1,12 +1,13 @@
 /* Programa que dibuixa un quadrat de 5x5 */
 public class Quadrats {
     public static void main(String[] args) {
+        //perque et demani quants quadrats vols
+        System.out.println("Quants?");
         dibuixaQuadrat();
     }
     
     public static void dibuixaQuadrat() {
-        //perque et demani quants quadrats vols
-        System.out.println("Quants?");
+        
         int quant = Integer.parseInt(Entrada.readLine());
         //bucle per quantes vegades vols que et faci el quadrat
         for (int vegades = 1; vegades <= quant; vegades++) {
