@@ -9,15 +9,20 @@ public class Quadrat {
     public static void dibuixaQuadrat(int n, char i) {
                 // dibuixa un quadrat
                 for (int linia=1; linia <= n; linia++) {
-                // dibuixa una línia
-                        for (int columna=1; columna <= n; columna++) {
-                        // dibuixa un element de la línia
-                        System.out.print(" " + i);
-                        }
-                        // dibuixa un salt de línia
-                        System.out.println();
+                        dibuixaLinia(n, i);
                 }
                 // dibuixa un salt de línia
                 System.out.println();
-        }
+    }
+    
+    public static void dibuixaLinia(int n, char i) {
+                // dibuixa una línia
+                for (int columna=1; columna <= n; columna++) {
+                        // dibuixa un element de la línia
+                        System.out.print(" " + i);
+                }
+                // dibuixa un salt de línia
+                System.out.println();
+    }
+               
 }
