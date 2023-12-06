@@ -1,4 +1,7 @@
-/* Programa que dibuixa un quadrat*/
+/* Programa que dibuixa un quadrat
+* Esta fet amb un modul que ens rediregueix al programa que dibuixaria un quadrat
+* resultat seria el dibuix d'un quadrat
+*/
 public class Quadrat {
     public static void main(String[] args) {
         int quadrat = Integer.parseInt(args[0]);
