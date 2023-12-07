@@ -7,17 +7,17 @@
         System.out.println("Text?");
         String text = Entrada.readLine();
                 if (!text.isBlank()) {
-                dibuixaTriangle(text);
+                dibuixaTriangleInvertit(text);
                 }
     }
                 
-        public static void dibuixaTriangle(String text) {
+        public static void dibuixaTriangleInvertit(String text) {
                 for (int linia= text.length()-1; linia >= 0; linia--) {
-                        dibuixaLinia(text, linia);
+                        dibuixaLiniaInvertida(text, linia);
                 }
         }
                
-        public static void dibuixaLinia(String text, int linia) {               
+        public static void dibuixaLiniaInvertida(String text, int linia) {               
         for (int columna=0; columna <= linia; columna++) {
                 int lletra = linia - columna;
                  if (columna == 0) {
