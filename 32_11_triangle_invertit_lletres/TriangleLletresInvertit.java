@@ -19,10 +19,11 @@
                
         public static void dibuixaLinia(String text, int linia) {               
         for (int columna=0; columna <= linia; columna++) {
+                int lletra = linia - columna;
                  if (columna == 0) {
-                System.out.print(text.charAt(columna));
+                System.out.print(text.charAt(lletra));
                 } else {
-                System.out.print(", " + text.charAt(columna));
+                System.out.print(", " + text.charAt(lletra));
                 }
         }
         System.out.println();
