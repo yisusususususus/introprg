@@ -19,7 +19,7 @@ public class MajusculitzaInicials {
                                         System.out.print(Character.toUpperCase(letra));
                                 }
                                 else {
-                                if (texto.charAt(pos-1)== ' '){
+                                if (texto.charAt(pos-1)== ' ' || texto.charAt(pos-1)== '-' || texto.charAt(pos-1)== '+' || texto.charAt(pos-1)== '!' || texto.charAt(pos-1)== '%' || texto.charAt(pos-1)== '^'){
                                         System.out.print(Character.toUpperCase(letra));
                                 }
                                 else if (letra == ' ') {
