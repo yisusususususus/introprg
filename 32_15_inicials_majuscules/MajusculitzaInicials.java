@@ -15,6 +15,7 @@ public class MajusculitzaInicials {
         public static void majusculitzaInicials(String texto) {
                         for (int pos=0; pos < texto.length(); pos++)  {
                                 char letra = texto.charAt(pos);
+                                Character.toLowerCase(letra);
                                 if (pos==0) {
                                         System.out.print(Character.toUpperCase(letra));
                                 }
