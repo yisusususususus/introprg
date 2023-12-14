@@ -7,7 +7,7 @@
         System.out.println("Text?");
         String text = Entrada.readLine();
                 if (!text.isBlank()) {
-                dibuixaTriangle(text);
+                        dibuixaTriangle(text);
                 }
     }                
         public static void dibuixaTriangle(String text) {
