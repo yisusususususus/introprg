@@ -1,23 +1,18 @@
 /*
- * Programa que et posa nomes les lletres entre comes
- * el resultat les lletres entre comes
+ * Programa que et posa nomes les lletres entre comes pero l'inreves
+ * el resultat les lletres entre comes pero el text a l'inreves
  */
 public class TextReves {
     public static void main(String[] args) {
         System.out.println("Text?");
         String texto = Entrada.readLine();
-        
-                for (int pos = texto.length()-1; pos <= 0; pos--) {
-                
-                        
-                                if (texto.length() == pos){
+                for (int pos = texto.length()-1; pos >= 0; pos--) {
+                        if (pos==0){
                                 System.out.print(texto.charAt(pos));
-                                } else {
+                        } else {
                                 System.out.print(texto.charAt(pos) + ", ");
-                                }
-                           
+                        }      
                 }
-                
-                System.out.println("");
+                        System.out.println("");
     }
 }
