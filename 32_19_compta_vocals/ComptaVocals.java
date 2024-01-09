@@ -8,7 +8,6 @@ public class ComptaVocals {
         String entrada = Entrada.readLine();
         int numAs = quantesOcurrencies(entrada, 'a');
         int numÀs = quantesOcurrencies(entrada, 'à');
-        int numÁs = quantesOcurrencies(entrada, 'á');
         int numEs = quantesOcurrencies(entrada, 'e');
         int numÈs = quantesOcurrencies(entrada, 'è');
         int numÉs = quantesOcurrencies(entrada, 'é');
@@ -23,7 +22,6 @@ public class ComptaVocals {
         int numÜs = quantesOcurrencies(entrada, 'ü');
         mostraOcurrencies('a', numAs);
         mostraOcurrencies('à', numÀs);
-        mostraOcurrencies('á', numÁs);
         mostraOcurrencies('e', numEs);
         mostraOcurrencies('è', numÈs);
         mostraOcurrencies('é', numÉs);
