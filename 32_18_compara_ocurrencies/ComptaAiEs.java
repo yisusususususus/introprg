@@ -29,6 +29,8 @@ public class ComptaAiEs {
                 comptadorE += 1;
             }
         }
+    }
+    public static void comparaOcurrencies(String text, char lletra1, char lletra2, int comptadorA, int comptadorE) {
         if (comptadorA > comptadorE) {
             System.out.println("Hi ha més 'a's que 'e's");
         } else if (comptadorA < comptadorE) {
