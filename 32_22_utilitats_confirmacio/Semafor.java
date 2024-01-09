@@ -6,7 +6,6 @@ public class Semafor {
     public static void main(String[] args) {
         System.out.println("Ets major d'edat?");
         String resposta = Entrada.readLine();
-        
         boolean confirma = UtilitatsConfirmacio(resposta);
         semaforo (confirma);
     }
