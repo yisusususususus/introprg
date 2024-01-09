@@ -7,11 +7,11 @@ public class Semafor {
         System.out.println("Ets major d'edat?");
         String resposta = Entrada.readLine();
         
-        boolean confirma = UtilitatsConfirmaciorespostaABoolean(resposta);
+        boolean confirma = UtilitatsConfirmacio(resposta);
         semaforo (confirma);
     }
     
-    public static boolean UtilitatsConfirmaciorespostaABoolean(String resposta) {
+    public static boolean UtilitatsConfirmacio(String resposta) {
         if (null == resposta) {     
             return false;
         }
