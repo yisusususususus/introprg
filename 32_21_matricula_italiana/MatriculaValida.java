@@ -14,11 +14,49 @@ public class MatriculaValida {
                 char quint = matricula.charAt(4);
                 char sext = matricula.charAt(5);
                 char septim = matricula.charAt(6);
-                if (Character.toUpperCase(primer) == primer) {
-                if (Character.isLetter(primer) == true) {
-                if (primer != ('I') && primer != ('O') && primer != ('Q') && primer != ('U') && primer != ('À') && primer != ('Ñ') && primer != ('ß')) {
-                //System.out.println("És una matrícula italiana vàlida");
-                if (Character.toUpperCase(segon) == segon) {
+                esLletraValidaPerMatriculaItaliana (primer);
+                esLletraValidaPerMatriculaItaliana (segon);
+                esLletraValidaPerMatriculaItaliana1 (tercer);
+                esLletraValidaPerMatriculaItaliana1 (quart);
+                esLletraValidaPerMatriculaItaliana1 (quint);
+                esLletraValidaPerMatriculaItaliana (sext);
+                esLletraValidaPerMatriculaItaliana (septim);
+                }
+}
+                public static boolean esLletraValidaPerMatriculaItaliana(char validador) {
+                if (Character.toUpperCase(validador) == validador) { 
+                if (Character.isLetter(validador) == true) {
+                if (validador != ('I') && validador != ('O') && validador != ('Q') && validador != ('U') && validador != ('À') && validador != ('Ñ') && validador != ('ß')) {
+                } else {
+                System.out.println("No és una matrícula italiana vàlida");
+                }
+                } else {
+                System.out.println("No és una matrícula italiana vàlida");
+                }
+                } else {
+                System.out.println("No és una matrícula italiana vàlida");
+                }
+                System.out.println("És una matrícula italiana vàlida");
+                return true;
+                }
+                public static boolean esLletraValidaPerMatriculaItaliana1(char validador1) {
+                
+                
+                if (Character.isLetter(validador1) == false) {
+                if (validador1 == ('0') || validador1 == ('1') || validador1 == ('2')  || validador1 == ('3') || validador1 == ('4') || validador1 == ('5') || validador1 == ('6')  || validador1 == ('7') || validador1 == ('8') || validador1 == ('9')) {
+                } else {
+                System.out.println("No és una matrícula italiana vàlida");
+                }
+                } else {
+                System.out.println("No és una matrícula italiana vàlida");
+                }
+                
+                System.out.println("És una matrícula italiana vàlida");
+                return true;
+                }
+                
+}
+ /*               if (Character.toUpperCase(segon) == segon) {
                 if (Character.isLetter(segon) == true) {
                 if (segon != ('I') && segon != ('O') && segon != ('Q') && segon != ('U') && segon != ('À') && segon != ('Ñ') && segon != ('ß')) {
                 //System.out.println("És una matrícula italiana vàlida");
@@ -98,3 +136,4 @@ public class MatriculaValida {
                 }
     }
 }
+*/
