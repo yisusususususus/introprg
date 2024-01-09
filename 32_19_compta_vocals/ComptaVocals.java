@@ -30,7 +30,7 @@ public class ComptaVocals {
         mostraOcurrencies('ï', numÏs);
         mostraOcurrencies('o', numOs);
         mostraOcurrencies('ó', numÓs);
-        mostraOcurrencies('Ò', numÒs);
+        mostraOcurrencies('ò', numÒs);
         mostraOcurrencies('u', numUs);
         mostraOcurrencies('ú', numÚs);
         mostraOcurrencies('ü', numÜs);
