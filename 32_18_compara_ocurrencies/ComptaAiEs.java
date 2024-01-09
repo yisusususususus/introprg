@@ -6,9 +6,11 @@ public class ComptaAiEs {
     public static void main(String[] args) {
         System.out.println("Introdueix un text");
         String entrada = Entrada.readLine();
+        char lletra1 = 'a';
+        char lletra2 = 'e';
         comptaLletra(entrada, 'a');
         comptaLletra(entrada, 'e');
-        comparaAiEs(entrada);
+        comparaOcurrencies(entrada, 'a', 'e');
     }
     public static void comptaLletra(String text, char lletra) {
         int comptador = 0;
@@ -19,18 +21,16 @@ public class ComptaAiEs {
         }
         System.out.println("Nombre de '" + lletra + "'s: " + comptador);
     }
-    public static void comparaAiEs(String text) {
+    public static void comparaOcurrencies(String text, char lletra1, char lletra2) {
         int comptadorA = 0;
         int comptadorE = 0;
         for (int i=0; i < text.length(); i++) {
-            if (text.charAt(i) == 'a') {
+            if (text.charAt(i) == lletra1) {
                 comptadorA += 1;
-            } else if (text.charAt(i) == 'e') {
+            } else if (text.charAt(i) == lletra2) {
                 comptadorE += 1;
             }
         }
-    }
-    public static void comparaOcurrencies(String text, char lletra1, char lletra2, int comptadorA, int comptadorE) {
         if (comptadorA > comptadorE) {
             System.out.println("Hi ha més 'a's que 'e's");
         } else if (comptadorA < comptadorE) {
