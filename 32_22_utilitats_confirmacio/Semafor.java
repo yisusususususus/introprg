@@ -1,34 +1,15 @@
 /*
  * Programa que em diu el color que te el semafor
  * com resutat dependent del color em diu si puc corre, espera i passa
+ * Y tambe es rederigeix al programa de utilitatsconfirmacio
  */
 public class Semafor {
     public static void main(String[] args) {
         System.out.println("Ets major d'edat?");
         String resposta = Entrada.readLine();
-        boolean confirma = UtilitatsConfirmacio(resposta);
-        semaforo(confirma);
-    }
-    
-    public static boolean UtilitatsConfirmacio(String resposta) {
-        if (null == resposta) {     
-            return false;
-        }
-        resposta = resposta.toLowerCase();
-        if (resposta.equals("s") || resposta.equals("y")) {
-            return true;
-        }
-        if (resposta.equals("sí") || resposta.equals("yes")) {
-            return true;
-        }
-        if (resposta.equals("si") || resposta.equals("vale") || resposta.equals("yeah")) {
-            return true;
-        }
-        return false;
-    }
-    
-    public static void semaforo(boolean confirmacio) {
-        if (! confirmacio) {
+        boolean confirma = UtilitatsConfirmacio.respostaABoolean(resposta);
+
+        if (! confirma) {
                 System.out.println("No pots fer servir aquest programa sense supervisió");
                 return;
         } else { 
