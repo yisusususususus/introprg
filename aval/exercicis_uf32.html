@@ -4,36 +4,45 @@
      <meta charset="UTF-8">
      <title>Resum de resultats</title>
      <style>
-       tr.exercise:hover { background-color: #f5f5f5; }
-       th, td { font-weight: normal; padding: 5px 10px; }
-       th { background-color: #1d96b2; color: white; }
-       td { border-bottom: 1px solid #ddd; }
-       tr.header th:first-child { border-top-left-radius: 5px; }
-       tr.header th:last-child { border-top-right-radius: 5px; }
+        div.title-container { display: flex; align-items: center; }
+        h1 { margin-left: 10px; }
+        img { height: 5em; vertical-align: middle; }
 
-       .questionable { cursor: help; }
-       span.help { cursor: help; }
-       td.attributes { text-align: center; white-space: nowrap; font-size: .6em;}
-       td.result     { text-align: center; padding: .5em; }
-       span.activeattrib { color: blue; font-weight:bolder; text-shadow: 1px 1px 2px #000000; cursor: help;}
-       span.innactiveattrib { color: lightgrey; font-weight: lighter; cursor: help;}
-       a.discrete:link, a.discrete:visited { color: black; text-decoration: none; }
+        tr.exercise:hover { background-color: #f5f5f5; }
+        th, td { font-weight: normal; padding: 5px 2px; }
+        th { background-color: #1d96b2; color: white; }
+        td { border-bottom: 1px solid #ddd; }
+        tr.header th:first-child { border-top-left-radius: 5px; }
+        tr.header th:last-child { border-top-right-radius: 5px; }
 
-       span.tooltip {
-           background-color: #fffffa;
-           padding: 10px;
-           box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
-           border-radius: 5px;
-           position: absolute;
-           z-index: 1;
-       }
-       span.clickable { cursor: pointer; }
-       #entry1 { position: relative; }
-       td.overdue { color: grey; font-style: italic; }
+        .questionable { cursor: help; }
+        span.help { cursor: help; }
+        td.attributes { text-align: center; white-space: nowrap; font-size: .6em;}
+        td.result     { text-align: center; padding: .5em; }
+        span.activeattrib { color: blue; font-weight:bolder; text-shadow: 1px 1px 2px #000000; cursor: help;}
+        span.innactiveattrib { color: lightgrey; font-weight: lighter; cursor: help;}
+        a.discrete:link, a.discrete:visited { color: black; text-decoration: none; }
+
+        span.tooltip {
+            background-color: #fffffa;
+            padding: 10px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+            position: absolute;
+            z-index: 1;
+        }
+        span.clickable { cursor: pointer; }
+        #entry1 { position: relative; }
+        td.overdue { color: grey; font-style: italic; }
      </style>
   </head>
   <body>
-      <h1>Resultats de la correcció automàtica</h1>
+      <div class="title-container">
+        <a class="discrete" href="https://gatrenat.github.io/introprgdev/">
+        <img src="https://gatrenat.github.io/introprgdev/_static/logoprg.png" alt="logo" title="obre els apunts">
+        </a>
+        <h1>Resultats de la correcció automàtica</h1>
+      </div>
       <p>Hola Jesús</p>
       <p>Aquest és un resum dels resultats de la correcció automàtica dels exercicis del teu repositori: <tt>git@github.com:JesusFortunyo/introprg.git</b>.</tt>
       <table>
@@ -49,12 +58,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #b9f61f62: 2023-11-23 09:31:42</span>
                                 </td>
@@ -66,12 +75,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #87b4aeab: 2023-11-23 09:56:47</span>
                                 </td>
@@ -83,12 +92,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #d25301a5: 2023-11-23 10:16:46</span>
                                 </td>
@@ -100,12 +109,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #53627a87: 2023-11-23 14:23:02</span>
                                 </td>
@@ -117,12 +126,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #71b36663: 2023-12-07 18:59:26</span>
                                 </td>
@@ -134,12 +143,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #196d19bf: 2023-11-29 10:33:43</span>
                                 </td>
@@ -151,12 +160,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #1a13309d: 2023-11-30 11:43:44</span>
                                 </td>
@@ -168,12 +177,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #c90ce29e: 2023-11-30 13:36:33</span>
                                 </td>
@@ -185,12 +194,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #7ea743f9: 2023-11-30 13:52:26</span>
                                 </td>
@@ -202,12 +211,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #cd0616f0: 2023-12-14 12:32:37</span>
                                 </td>
@@ -219,12 +228,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #610bcd0d: 2023-12-07 19:16:59</span>
                                 </td>
@@ -236,12 +245,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #69e96e49: 2023-12-07 19:28:45</span>
                                 </td>
@@ -253,12 +262,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="falla">❌</span>
               </td>
               <td>
-                  <span class="help">NomesLletres.java: [lin 13]: Cal reestructurar el bucle for perquè satisfagui els requeriments d'aquest curs</span>
+                  <span>NomesLletres.java: [lin 13]: Cal reestructurar el bucle for perquè satisfagui els requeriments d'aquest curs</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #6ec513cc: 2023-12-07 19:33:10</span>
                                 </td>
@@ -270,12 +279,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #12297386: 2023-12-07 19:37:52</span>
                                 </td>
@@ -287,12 +296,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #a07fb3e9: 2023-12-13 11:52:00</span>
                                 </td>
@@ -304,12 +313,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #465db3e7: 2023-12-14 12:30:45</span>
                                 </td>
@@ -321,12 +330,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="Cal prgtest">🔄</span>
               </td>
               <td>
-                  <span class="help">No executat prgtest pels darrers canvis</span>
+                  <span>No executat prgtest pels darrers canvis</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #ae8a1bea: 2024-01-09 08:14:24</span>
                                 </td>
@@ -338,12 +347,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #e789cd47: 2024-01-09 08:41:33</span>
                                 </td>
@@ -355,12 +364,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">Passa totes les proves</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #dffa8daa: 2024-01-09 09:03:35</span>
                                 </td>
@@ -372,12 +381,12 @@
                   <span class="activeattrib" title="Exercici amb complexitat addicional">☆</span>
                   <span class="innactiveattrib" title="Exercici sense proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -387,12 +396,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="Cal prgtest">🔄</span>
               </td>
               <td>
-                  <span class="help">No executat prgtest pels darrers canvis</span>
+                  <span>No executat prgtest pels darrers canvis</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #087d4792: 2024-01-09 10:23:53</span>
                                 </td>
@@ -404,14 +413,14 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
-                  <span class='help' title="Cal prgtest">🔄</span>
+                  <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">No executat prgtest pels darrers canvis</span>
+                  <span>Passa totes les proves</span>
                                     <span class="clickable"></span>
-                  <span class="tooltip">Commit #28e6799c: 2024-01-09 20:01:34</span>
+                  <span class="tooltip">Commit #b75d44f7: 2024-01-10 09:30:30</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -421,12 +430,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
-                  <span class='help' title="fora de termini">⏰</span>
+                  <span class='help' title="Cal prgtest">🔄</span>
               </td>
               <td>
-                  <span class="help">Lliurat fora de termini</span>
+                  <span>No executat prgtest pels darrers canvis</span>
                                     <span class="clickable"></span>
                   <span class="tooltip">Commit #8feaca95: 2024-01-11 13:37:40</span>
                                 </td>
@@ -438,12 +447,14 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
-                  <span class='help' title="NP">✖</span>
+                  <span class='help' title="falla">❌</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>UtilString.java: [lin 9]: Cal reestructurar el bucle for perquè satisfagui els requeriments d'aquest curs</span>
+                                    <span class="clickable"></span>
+                  <span class="tooltip">Commit #7b31b16c: 2024-01-12 09:41:32</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -453,12 +464,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="innactiveattrib" title="Exercici sense proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -468,12 +479,14 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
-                  <span class='help' title="NP">✖</span>
+                  <span class='help' title="passa">✅</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>Passa totes les proves</span>
+                                    <span class="clickable"></span>
+                  <span class="tooltip">Commit #25ebeef3: 2024-01-12 10:31:06</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -483,12 +496,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -498,12 +511,12 @@
                   <span class="innactiveattrib" title="Exercici amb complexitat estàndard">☆</span>
                   <span class="activeattrib" title="Exercici amb proves automàtiques">✓</span>
               </td>
-              <td duedate="2024-01-09T23:59:59.999999+01:00">dm 9 de gener</td>
+              <td duedate="2024-01-12T23:59:59.999999+01:00">dv 12 de gener</td>
               <td class="result">
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -518,7 +531,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -533,7 +546,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -548,7 +561,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -563,7 +576,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -578,7 +591,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -593,7 +606,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -608,7 +621,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -623,7 +636,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -638,7 +651,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -653,7 +666,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -668,7 +681,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -683,7 +696,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -698,7 +711,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -713,7 +726,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -728,7 +741,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -743,7 +756,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -758,7 +771,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -773,7 +786,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -788,7 +801,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -803,7 +816,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -818,7 +831,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -833,7 +846,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -848,7 +861,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -863,7 +876,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -878,7 +891,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -893,7 +906,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -908,7 +921,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -923,7 +936,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -938,7 +951,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -953,7 +966,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -968,7 +981,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -983,7 +996,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -998,7 +1011,7 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
           <tr class="exercise">
@@ -1013,11 +1026,11 @@
                   <span class='help' title="NP">✖</span>
               </td>
               <td>
-                  <span class="help">No lliurat</span>
+                  <span>No lliurat</span>
                                 </td>
           </tr>
                 </table>
-      <p>Darrer commit avaluat #28e6799camb data2024-01-09 20:01:34</p><script>
+      <p>Darrer commit avaluat #25ebeef3 amb data 2024-01-12 10:31:06</p><script>
       // connect results to tooltip
       document.querySelectorAll('tr.exercise').forEach(function (tr) {
           const button = tr.querySelector('span.clickable');
