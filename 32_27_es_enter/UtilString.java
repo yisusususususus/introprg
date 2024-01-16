@@ -5,9 +5,9 @@
 public class UtilString {
         
     public static boolean esEnter (String text2) {
-        boolean lletra = true;
-        boolean caracter = true;
-        boolean correcte = true;
+        boolean lletra = false;
+        boolean caracter = false;
+        boolean correcte = false;
         int simbol = 0;
                 
             for (int i =0; i < text2.length(); i++) {
