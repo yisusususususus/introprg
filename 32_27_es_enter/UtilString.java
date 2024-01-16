@@ -4,8 +4,7 @@
  */
 public class UtilString {
         
-    public static String esEnter (String text2) {
-        String inici = "";
+    public static boolean esEnter (String text2) {
         boolean lletra = false;
         boolean caracter = false;
         boolean correcte = false;
@@ -39,6 +38,6 @@ public class UtilString {
                 System.out.println ("És enter");
                 }
                 
-                return inici;       
+                return lletra;       
         }                     
     }  
