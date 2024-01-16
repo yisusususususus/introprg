@@ -21,7 +21,7 @@ public class UtilString {
                             caracter = true;    
                         }
                 }
-                else {
+                else if (Character.isDigit(letra)){
                 correcte = true;
                 }                
                 }  
@@ -31,7 +31,7 @@ public class UtilString {
                 System.out.println ("No és enter");
              } else if (correcte == false) {
                 System.out.println ("No és enter");
-             } else {
+             } else if (correcte == true ){
                 System.out.println ("És enter");
                 }
                 
