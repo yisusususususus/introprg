@@ -20,9 +20,6 @@ public class UtilString {
                         if (simbol > 1) {
                             caracter = true;    
                         }
-                    }
-                else if (text2.isBlank()) {
-                    correcte = false;
                 }
                 else {
                 correcte = true;
