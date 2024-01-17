@@ -6,15 +6,15 @@ public class UtilString {
         
     public static boolean esEnter (String text2) {
         
+        String text3 = text2.strip();
         boolean lletra = false;
         boolean caracter = false;
         boolean correcte = false;
         int simbol = 0;
         
-        
-                
-            for (int i =0; i < text2.length(); i++) {
-                char letra = text2.charAt(i);
+             
+            for (int i =0; i < text3.length() ; i++) {
+                char letra = text3.charAt(i);
                 if (Character.isLetter(letra)) { 
                     lletra = true; 
                 }
