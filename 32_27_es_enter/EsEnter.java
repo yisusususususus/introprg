@@ -12,7 +12,8 @@ public class EsEnter {
         while (!text.isEmpty() && !text.isBlank()){
                 if (!text.isEmpty() && !text.isBlank()){
                         UtilString.esEnter(text);
-                        
+                        text = Entrada.readLine();
+                        text = text.strip();
                  }else {
                         
                  }

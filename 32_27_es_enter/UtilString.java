@@ -5,7 +5,7 @@
 public class UtilString {
         
     public static boolean esEnter (String text2) {
-        text2 = text2.strip();
+        
         boolean lletra = false;
         boolean caracter = false;
         boolean correcte = false;
