@@ -10,7 +10,7 @@ public class UtilString {
         boolean correcte = false;
         int simbol = 0;
         
-        text2 = text2.strip();
+        text2 = text2.trim();
                 
             for (int i =0; i < text2.length(); i++) {
                 char letra = text2.charAt(i);
