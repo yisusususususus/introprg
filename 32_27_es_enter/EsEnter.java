@@ -17,8 +17,7 @@ public class EsEnter {
                  }else {
                         
                  }
-                text = Entrada.readLine();
-                text = text.strip();
+                
         }    
         System.out.println("Adéu");
 
