@@ -28,7 +28,7 @@ public class UtilString {
                 correcte = true;
                 }                
                 }  
-             if (caracter || lletra || !correcte) {
+             if (caracter || lletra || !correcte || text3.isEmpty()) {
                 System.out.println ("No és enter");
                 return false;
              } else {
