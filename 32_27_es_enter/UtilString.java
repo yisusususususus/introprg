@@ -25,16 +25,13 @@ public class UtilString {
                 correcte = true;
                 }                
                 }  
-             if (caracter == true) {
+             if (caracter || lletra || !correcte) {
                 System.out.println ("No és enter");
-             } else if (lletra == true) {
-                System.out.println ("No és enter");
-             } else if (correcte == false) {
-                System.out.println ("No és enter");
-             } else if (correcte == true ){
+                return false;
+             } else {
                 System.out.println ("És enter");
-                }
-                
-                return lletra;       
+                return true;
+             }
+                      
         }                     
     }  
