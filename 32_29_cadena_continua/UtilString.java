@@ -38,7 +38,7 @@ public class UtilString {
        }
        } 
        
-       public static String cadenaContinua(int nombre, String texto) {
+       public static String cadenaContinua(String texto, int nombre) {
         String cadena = "";
            for (int i = 0; i <= nombre-1; i++) {                                        
                 char letra = texto.charAt(i % texto.length());

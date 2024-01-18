@@ -16,7 +16,7 @@ public class CadenaContinua {
                         String nom = Entrada.readLine();
                         if (UtilString.esEnter(nom)){
                                 int nombre = Integer.parseInt(nom);
-                                System.out.print(UtilString.cadenaContinua(nombre,texto));
+                                System.out.print(UtilString.cadenaContinua(texto, nombre));
                                  
                          }else{
                                 System.out.println("error");                      
