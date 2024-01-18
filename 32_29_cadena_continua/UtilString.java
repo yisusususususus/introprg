@@ -31,10 +31,10 @@ public class UtilString {
             }  
        }
        if (esEnter){
-
+                System.out.println("error");
                 return true;
        } else {
-                System.out.println("error");
+                
                 return false;
        }
        }                 
