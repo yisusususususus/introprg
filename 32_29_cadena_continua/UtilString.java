@@ -4,9 +4,10 @@
  */
 public class UtilString {
         
-    public static boolean esEnter (String text2) {
+    public static boolean esEnter (int text3) {
     
         boolean esEnter= true;
+        String text2 = Integer.toString(text3);
         
         if (text2.isEmpty()){
                 return false;

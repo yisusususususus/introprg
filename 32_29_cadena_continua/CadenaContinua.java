@@ -13,11 +13,11 @@ public class CadenaContinua {
                 } else {
                         
                         System.out.println("Nombre?");
-                        String nombre = Entrada.readLine();
+                        int nombre = Integer.parseInt(Entrada.readLine());
                         if (UtilString.esEnter(nombre)){
-                                for (int i = 0; i <= texto.length()-1; i++) {
+                                for (int i = 0; i <= nombre-1; i++) {
                                 char letra = texto.charAt(i % texto.length());
-                                System.out.print(letra);
+                                System.out.print( letra);
                                 } 
                          }else{
                                 System.out.println("error");                      
