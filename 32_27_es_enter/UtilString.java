@@ -20,13 +20,13 @@ public class UtilString {
              
             for (int i =0; i < text2.length() ; i++) {
                 char letra = text2.charAt(i);
-                if (!Character.isDigit(letra) && letra != '-' && letra != '+' ) { 
+                if ((!Character.isDigit(letra)) && letra != '-' && letra != '+' ) { 
                     esEnter = false;
                     break; 
                 }
-                else if (text2.length()>1 && i>text2.length()-1){
+                else if (text2.length()>1 && i<text2.length()-1){
                         char elOtro = text2.charAt(i+1);
-                        if (letra == '+' || letra == '-'){
+                        if (elOtro == '+' || elOtro == '-'){
                                 esEnter = false;
                                 break;
                         }
