@@ -4,10 +4,9 @@
  */
 public class UtilString {
         
-    public static boolean esEnter (int text3) {
+    public static boolean esEnter (String text2) {
     
         boolean esEnter= true;
-        String text2 = Integer.toString(text3);
         
         if (text2.isEmpty()){
                 return false;
@@ -31,11 +30,20 @@ public class UtilString {
             }  
        }
        if (esEnter){
-                System.out.println("");
+                
                 return true;
        } else {
-                System.out.println("error");
+                
                 return false;
        }
-       }                 
+       } 
+       
+       public static String cadenaContinua(int nombre, String texto) {
+        String cadena = "";
+           for (int i = 0; i <= nombre-1; i++) {                                        
+                char letra = texto.charAt(i % texto.length());
+                cadena = cadena +letra;   
+           }
+           return cadena;
+           }        
 }  
