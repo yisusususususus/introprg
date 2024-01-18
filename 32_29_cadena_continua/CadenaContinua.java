@@ -8,7 +8,7 @@ public class CadenaContinua {
         System.out.println("Text?");
         String texto = Entrada.readLine();
         
-                if (texto.isBlank() && texto.isEmpty() || texto == "vuit") {
+                if (texto.isBlank() && texto.isEmpty() || Character.isLetter(texto.charAt(0))) {
                         System.out.println("error");
                 } else {
                         
