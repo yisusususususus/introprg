@@ -34,7 +34,7 @@ public class UtilString {
 
                 return true;
        } else {
-
+                System.out.println("error");
                 return false;
        }
        }                 
