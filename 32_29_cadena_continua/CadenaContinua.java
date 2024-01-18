@@ -14,15 +14,15 @@ public class CadenaContinua {
                         
                         System.out.println("Nombre?");
                         String nom = Entrada.readLine();
-                        if (UtilString.esEnter(nom)){
+                        
+                        if (UtilString.esEnter(nom)) {
+                        
                                 int nombre = Integer.parseInt(nom);
                                 System.out.print(UtilString.cadenaContinua(texto, nombre));
                                  
-                         }else{
+                         } else {
                                 System.out.println("error");                      
                          }
                 }
-                
-        
     }
 }

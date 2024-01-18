@@ -1,6 +1,6 @@
 /*
- * Programa que et diu si es enter o no es enter
- * el resultat sera si es enter o no es enter
+ * Programa que et diu un text depenent de les vegades que volguis
+ * el resultat sera el text depenent del nombre que li posis
  */
 public class UtilString {
         
