@@ -12,7 +12,7 @@ public class EntersEntreComes {
         numeros[3] = 4;
         numeros[4] = 5;
         for (int i = 0; i < numeros.length; i++) {
-            System.out.println("Valor " + (i + 1) + "? ");
+            System.out.println("Valor " + (i + 1) + "?");
             System.out.println(numeros[i]);
         }
         
