@@ -20,7 +20,7 @@ public class UtilString {
              
             for (int i =0; i < text2.length() ; i++) {
                 char letra = text2.charAt(i);
-                if (!Character.isDigit(letra) ) { 
+                if (!Character.isDigit(letra) && letra != '-' && letra != '+' ) { 
                     esEnter = false;
                     break; 
                 }
