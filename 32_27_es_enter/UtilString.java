@@ -5,36 +5,43 @@
 public class UtilString {
         
     public static boolean esEnter (String text2) {
-        
+       /* 
         String text3 = text2.strip();
         boolean lletra = false;
         boolean caracter = false;
         boolean correcte = false;
         int simbol = 0;
+        */
+        boolean esEnter= true;
         
-             
-            for (int i =0; i < text3.length() ; i++) {
-                char letra = text3.charAt(i);
-                if (Character.isLetter(letra)) { 
-                    lletra = true; 
-                }
-                else if (letra == '+' || letra == '-') {       
-                        simbol +=  1;
-                        if (simbol > 1) {
-                            caracter = true;    
-                        }
-                }
-                else if (Character.isDigit(letra)){
-                correcte = true;
-                }                
-                }  
-             if (caracter || lletra || !correcte || text3.isEmpty()) {
-                System.out.println ("No és enter");
+        if (text2.isEmpty()){
                 return false;
-             } else {
-                System.out.println ("És enter");
+        }else{
+             
+            for (int i =0; i < text2.length() ; i++) {
+                char letra = text2.charAt(i);
+                if (!Character.isDigit(letra) ) { 
+                    esEnter = false;
+                    break; 
+                }
+                else if (text2.length()>1 && i>text2.length()-1){
+                        char elOtro = text2.charAt(i+1);
+                        if (letra == '+' || letra == '-'){
+                                esEnter = false;
+                                break;
+                        }
+                }else{  
+                        break;
+                }
+                             
+                }  
+               }
+               if (esEnter){
+                System.out.println("es enter");
                 return true;
-             }
-                      
-        }                     
+               }else{
+                System.out.println("no es enter");
+                return false;
+                }
+               }                 
     }  
