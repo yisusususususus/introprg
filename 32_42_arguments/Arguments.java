@@ -12,9 +12,9 @@ public class Arguments{
         
                 for (int numero = 0; numero < args.length; numero++){
                         if (UtilString.esEnter(args[numero])){
-                                System.out.println("["+numero+"]"+ "\""+args[numero]+"\""+": és enter");
+                                System.out.println("[" + numero + "] " + "\"" + args[numero] + "\"" + ": és enter");
                         } else {
-                                System.out.println("["+numero+"]"+ "\""+args[numero]+"\""+": no és enter");
+                                System.out.println("[" + numero + "] " + "\"" + args[numero] + "\"" + ": no és enter");
                         }
                  }
         }    
