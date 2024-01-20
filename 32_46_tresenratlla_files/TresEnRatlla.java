@@ -6,8 +6,8 @@ public class TresEnRatlla {
     public static void main(String[] args){
         // declaració de les files
         char[] fila0 = new char[3];
-        char[] fila1 = new char[3];
-        char[] fila2 = new char[3];
+        char[] fila1 = new char[6];
+        char[] fila2 = new char[9];
 
         // inicialització de la fila 0
         fila0[0] = 'O';
@@ -15,14 +15,14 @@ public class TresEnRatlla {
         fila0[2] = 'X';
 
         // inicialització de la fila 1
-        fila1[0] = 'O';
-        fila1[1] = '·';
-        fila1[2] = 'X';
+        fila1[3] = 'O';
+        fila1[4] = '·';
+        fila1[5] = 'X';
 
         // inicialització de la fila 2
-        fila2[0] = 'O';
-        fila2[1] = '·';
-        fila2[2] = 'X';
+        fila2[6] = 'O';
+        fila2[7] = '·';
+        fila2[8] = 'X';
 
         // mostra el taulell
         mostraFila(fila0);
