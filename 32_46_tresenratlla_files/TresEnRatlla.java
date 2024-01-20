@@ -15,14 +15,14 @@ public class TresEnRatlla {
         fila0[2] = 'X';
 
         // inicialització de la fila 1
-        fila1[0] = 'O';
-        fila1[1] = '·';
-        fila1[2] = 'X';
+        fila1[0] = 'X';
+        fila1[1] = 'X';
+        fila1[2] = 'O';
 
         // inicialització de la fila 2
         fila2[0] = 'O';
         fila2[1] = '·';
-        fila2[2] = 'X';
+        fila2[2] = '·';
 
         // mostra el taulell
         mostraFila(fila0);
