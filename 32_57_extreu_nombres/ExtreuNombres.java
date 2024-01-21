@@ -18,16 +18,13 @@ public class ExtreuNombres {
 
         // tracta pas actual
         char primer = text.charAt(0);
-        if (Character.isDigit(primer)) {
-            System.out.print(primer);
-        } else {
-                System.out.print(" ");
-        }
+        String nombres = Character.isDigit(text.charAt(0)) ? 1 : 0;
 
         // tracta pas recursiu
                 String restaText = text.substring(1);  // resta del text
                 String restaNombres = extreuNombres(restaText);       // crida recursiva
         // composa resultat
-        return Character.isDigit(primer) ? primer + restaNombres : restaNombres;
+        String total = nombres + restaNombres;
+        return "";
     }
 }
