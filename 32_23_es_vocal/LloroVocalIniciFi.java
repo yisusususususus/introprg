@@ -8,56 +8,45 @@ public class LloroVocalIniciFi {
     public static void main(String[] args) {
         System.out.println("El lloro demana paraula amb vocal a l'inici o/i final");
         String lloro = Entrada.readLine();
-       while (!lloro.isBlank()) {
-            if (lloro.toLowerCase() == lloro) {
-            char vocal = lloro.charAt(0);
-            if (vocal == ('a') || vocal == ('e') || vocal == ('i') || vocal == ('o') || vocal == ('u')) {
-            
-            System.out.println("El lloro diu: " + lloro);
-            System.out.println("El lloro demana paraula amb vocal a l'inici o/i final");
-            lloro = Entrada.readLine();
-            } else {
-                LloroVocalMinuscules (lloro, vocal);
-                System.out.println("El lloro demana paraula amb vocal a l'inici o/i final");
-                lloro = Entrada.readLine();
-            }   
-        } else {
+        
+        while (!lloro.isBlank()) {
+                char vocal = lloro.toLowerCase().charAt(0);
+                if (vocal == ('a') || vocal == ('e') || vocal == ('i') || vocal == ('o') || vocal == ('u')) {
+                        System.out.println("El lloro diu: " + lloro);
+                } else {
+                        LloroVocalMinuscules (lloro);
+                }
                 System.out.println("El lloro demana paraula amb vocal a l'inici o/i final");
                 lloro = Entrada.readLine();
         }
-        }
-        adeu (lloro);
-        return;
+        adeu ();
+        
 }
-        public static void adeu (String confirmacio) {
+
+        public static void adeu () {
                 System.out.println("El lloro demana confirmació per finalitzar");
-                confirmacio = Entrada.readLine();
+                String confirmacio = Entrada.readLine();
                 boolean confirma = UtilitatsConfirmacio.respostaABoolean(confirmacio);
                 if (confirma) {
                         System.out.println("Adéu");
                 } else {
-                        return;
+                        
                 }
-        //return;
         }
 
-            public static void LloroVocalMinuscules(String lloro, char lletra) {
+        public static void LloroVocalMinuscules(String lloro) {
                while (!lloro.isBlank()) {
-                    lletra = lloro.charAt(lloro.length() - 1);
-                    if (lletra == ('a') || lletra == ('e') || lletra == ('i') || lletra == ('o') || lletra == ('u')) { 
+                    char lletra = lloro.charAt(lloro.length() - 1);
+                        if (lletra == ('a') || lletra == ('e') || lletra == ('i') || lletra == ('o') || lletra == ('u')) { 
                         System.out.println("El lloro diu: " + lloro);
-                        System.out.println("El lloro demana paraula amb vocal a l'inici o/i final");
-                        lloro = Entrada.readLine();
+                        break;
                         } else {
                         System.out.println("El lloro demana paraula amb vocal a l'inici o/i final");
                         lloro = Entrada.readLine();
-                        return;
                         }   
                         } 
-                        adeu (lloro);
-                        return;
+                        adeu ();
+
         } 
                               
-}
-
-      
+}     
