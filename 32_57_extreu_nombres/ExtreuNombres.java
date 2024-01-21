@@ -20,6 +20,8 @@ public class ExtreuNombres {
         char primer = text.charAt(0);
         if (Character.isDigit(primer)) {
             System.out.print(primer);
+        } else if (primer == ' ')  {
+                System.out.print(" ");
         }
 
         // tracta pas recursiu
