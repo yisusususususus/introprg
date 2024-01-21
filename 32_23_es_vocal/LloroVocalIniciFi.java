@@ -11,7 +11,7 @@ public class LloroVocalIniciFi {
         
         while (!lloro.isBlank()) {
                 char vocal = lloro.toLowerCase().charAt(0);
-                if (vocal == ('a') || vocal == ('e') || vocal == ('i') || vocal == ('o') || vocal == ('u')) {
+                if (vocal == ('a') || vocal == ('e') || vocal == ('i') || vocal == ('o') || vocal == ('u') || vocal == ('à') || vocal == ('á') || vocal == ('è') || vocal == ('é') || vocal == ('í') || vocal == ('ì') || vocal == ('ò') || vocal == ('ó') || vocal == ('ù') || vocal == ('ú')) {
                         System.out.println("El lloro diu: " + lloro);
                 } else {
                         LloroVocalMinuscules (lloro);
@@ -36,8 +36,8 @@ public class LloroVocalIniciFi {
 
         public static void LloroVocalMinuscules(String lloro) {
                while (!lloro.isBlank()) {
-                    char lletra = lloro.charAt(lloro.length() - 1);
-                        if (lletra == ('a') || lletra == ('e') || lletra == ('i') || lletra == ('o') || lletra == ('u')) { 
+                    char vocal = lloro.charAt(lloro.length() - 1);
+                        if (vocal == ('a') || vocal == ('e') || vocal == ('i') || vocal == ('o') || vocal == ('u') || vocal == ('à') || vocal == ('á') || vocal == ('è') || vocal == ('é') || vocal == ('í') || vocal == ('ì') || vocal == ('ò') || vocal == ('ó') || vocal == ('ù') || vocal == ('ú')) { 
                         System.out.println("El lloro diu: " + lloro);
                         break;
                         } else {
