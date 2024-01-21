@@ -28,6 +28,6 @@ public class ExtreuNombres {
                 String restaText = text.substring(1);  // resta del text
                 String restaNombres = extreuNombres(restaText);       // crida recursiva
         // composa resultat
-        return primer + restaNombres;
+        return Character.isDigit(primer) ? primer + restaNombres : restaNombres;
     }
 }
