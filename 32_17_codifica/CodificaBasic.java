@@ -10,36 +10,35 @@ public class CodificaBasic {
                 System.out.println("Quants?");
                 int quants = Integer.parseInt(Entrada.readLine());
                 
-                        if (text.isBlank()) {
-                                System.out.println("");
-                        } else if (quants >= 0) {
-                                String codificacio = codifica(text, quants);
-                                System.out.println(codificacio);
-                        } else {
-                                System.out.println("No s'accepten números negatius");
+                        if (!text.isBlank()) {
+                                codifica(text, quants);
                         }
+                        
         }
         
         public static void codifica(String text, int quants) {
         
-                String abecedario = "abcdefghijklmnopqrstuvwxyz";
+                char lletres;
                 String codificacio = "";
                 
-                for (int i = 0; i < text.length(); i++) {
-                        char letra = text.charAt(i);
-                        int pos = abecedario.indexOf(letra);
-                        if (pos != -1) {
-                                int pos1 = pos + quants;
-                                if (pos1 < abecedario.length()) {
-                                        codificacio += abecedario.charAt(pos1);
+                if (quants > 0) {
+                        for (int i = 0; i < text.length(); i++) {
+                                lletres = text.charAt(i);
+                                if (lletres >= 'a' && lletres <= 'z') {
+                                        for (int a = 1; a <= quants; a++) {
+                                                lletres = ((char)(lletres + 1));
+                                                if (lletres > 'z') {
+                                                        lletres = 'a';
+                                                }
+                                        }
+                                        codificacio = codificacio + lletres;
                                 } else {
-                                        codificacio += abecedario.charAt(pos1 - abecedario.length());
+                                        codificacio = codificacio + lletres;
                                 }
-                        } else {
-                                codificacio += letra;
                         }
-                
+                        System.out.println(codificacio);
+                } else {
+                        System.out.println(text);
                 }
-                return codificacio;
         }
 }
