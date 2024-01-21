@@ -5,6 +5,7 @@
 public class UtilString {
         
     public static String nomesLletres (String text) {
+    
         String nomesLletres = "";
         for (char pos = 0; pos <= text.length()-1; pos++) {
                 if (Character.isLetter(text.charAt(pos))) {
@@ -15,6 +16,7 @@ public class UtilString {
     }
     
     public static String lletresSeparades (String nomesLletres) {
+    
         String lletresSeparades = "";
         for (int pos = 0; pos < nomesLletres.length(); pos++){
                 if (pos == 0){
