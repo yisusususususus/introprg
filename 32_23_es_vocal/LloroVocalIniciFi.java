@@ -29,6 +29,7 @@ public class LloroVocalIniciFi {
                 boolean confirma = UtilitatsConfirmacio.respostaABoolean(confirmacio);
                 if (confirma) {
                         System.out.println("Adéu");
+                        
                 } else {
                         
                 }
@@ -45,7 +46,7 @@ public class LloroVocalIniciFi {
                         lloro = Entrada.readLine();
                         }   
                         } 
-                        adeu ();
+                        
 
         } 
                               
