@@ -25,7 +25,7 @@ public class MatriculaValida {
         }
         public static boolean esLletraValidaPerMatriculaItaliana(char validador) {
                 if (Character.isLetter(validador) && Character.toUpperCase(validador) == validador) { 
-                        if (validador != 'I' && validador != 'O' && validador != 'Q' && validador != 'U' && validador != 'À' && validador != 'Ñ' && validador != 'ß') {
+                        if (validador != 'I' && validador != 'O' && validador != 'Q' && validador != 'U' && validador != 'À' && validador != 'Ñ' && validador != 'ß' && validador != 'あ' && validador != 'で' && validador != 'È' && validador != 'É') {
                                 return true;
                         } else {
                                 System.out.println("No és una matrícula italiana vàlida");
