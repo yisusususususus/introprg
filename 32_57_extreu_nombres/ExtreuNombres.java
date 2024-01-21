@@ -13,7 +13,7 @@ public class ExtreuNombres {
     // extreu els nombres i els retorna concatenats
     public static String extreuNombres(String text) {
         if (text.isEmpty()) {      // cas base
-            
+            //return;
         }
 
         // tracta pas actual
@@ -23,10 +23,11 @@ public class ExtreuNombres {
         }
 
         // tracta pas recursiu
-        String restaText = text.substring(1);  // resta del text
-        extreuNombres(restaText);      // crida recursiva
-
-        // composa resultat
+        if (text.length() > 1){
+                String restaText = text.substring(1);  // resta del text
+                extreuNombres(restaText);
+        }      // crida recursiva
         return text;
+        // composa resultat
     }
 }
