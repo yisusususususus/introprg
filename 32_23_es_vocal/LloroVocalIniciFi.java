@@ -46,7 +46,7 @@ public class LloroVocalIniciFi {
                         lloro = Entrada.readLine();
                         }   
                         } 
-                        
+                adeu ();            
 
         } 
                               
