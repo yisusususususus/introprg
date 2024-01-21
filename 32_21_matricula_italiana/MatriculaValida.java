@@ -19,6 +19,8 @@ public class MatriculaValida {
                         if (esLletraValidaPerMatriculaItaliana (primer) && esLletraValidaPerMatriculaItaliana (segon) && esLletraValidaPerMatriculaItaliana1 (tercer) && esLletraValidaPerMatriculaItaliana1 (quart) && esLletraValidaPerMatriculaItaliana1 (quint) && esLletraValidaPerMatriculaItaliana (sext) && esLletraValidaPerMatriculaItaliana (septim)) {
                         System.out.println("És una matrícula italiana vàlida");
                         }
+                } else {
+                        System.out.println("No és una matrícula italiana vàlida");
                 }
         }
         public static boolean esLletraValidaPerMatriculaItaliana(char validador) {
