@@ -13,8 +13,8 @@ public class FitxerVocalIniciFi {
         while ((cami=input.readLine())!=null) {
                 char primera = cami.charAt(0);
                 char ultima = cami.charAt(cami.length() -1);
-                boolean vocal = UtilString.esvocal(primera, ultima);
-                if (vocal){
+                
+                if (UtilString.esVocal(primera)||UtilString.esVocal(ultima)){
 
 
                         System.out.println(cami);
