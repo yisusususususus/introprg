@@ -49,7 +49,7 @@ public class Recordat {
     public static void mostraRecords(final String nomFitxer) throws IOException {
         BufferedReader input = new BufferedReader(new FileReader(nomFitxer));
         String primera_palabra = input.readLine();
-        if (primera_palabra.isEmpty()) {
+        if (null == primera_palabra) {
                 System.out.println("El lloro no recorda res");
         } else {
         System.out.println("El lloro recorda: " + primera_palabra);
