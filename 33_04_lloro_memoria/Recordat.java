@@ -48,14 +48,16 @@ public class Recordat {
      */
     public static void mostraRecords(final String nomFitxer) throws IOException {
         BufferedReader input = new BufferedReader(new FileReader(nomFitxer));
-        
-        
+        if (nomFitxer.isEmpty()) {
+                System.out.println("El lloro no recorda res");
+        } else {
          while (true) {
             String linia = input.readLine();                        
             if (null == linia) break;
             System.out.println("El lloro recorda: " + linia);
         }
         input.close();
+        }
     }
 
 }
