@@ -9,10 +9,14 @@ import java.io.FileWriter;
 import java.io.BufferedWriter;
 public class Traduccio {
     public static void main(String[] args) throws IOException { 
+        if (args.length == 3) {
         String origen = args[0];
         String traduccio = args[1];
         String destinacio = args[2];
         tradueix(origen, traduccio, destinacio);
+        } else {
+              System.out.println("ERROR: Cal especificar els fitxers origen, traduccio i destinació");  
+        }
         
     }
 
