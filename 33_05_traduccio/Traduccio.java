@@ -46,7 +46,7 @@ public class Traduccio {
                         String liniatraduccio = input.readLine();
                         if (null == liniatraduccio) break;
                         String[] arraylinia  = liniatraduccio.split(",");
-                        linia = linia.replace(arraylinia[0],arraylinia[1]);
+                        linia = linia.replace(arraylinia[0],arraylinia[1].trim());
                         
                 }
                 input.close();
