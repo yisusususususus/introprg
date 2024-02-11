@@ -55,11 +55,11 @@ public class ClassificaMatricules {
                         if (validador != 'I' && validador != 'O' && validador != 'Q' && validador != 'U' && validador != 'À' && validador != 'Ñ' && validador != 'ß' && validador != 'あ' && validador != 'で' && validador != 'È' && validador != 'É') {
                                 return true;
                         } else {
-                                System.out.println("No és una matrícula italiana vàlida");
+                                
                                 return false;
                         }
                 } else {
-                        System.out.println("No és una matrícula italiana vàlida");
+                        
                         return false;
                 }
         }
@@ -69,11 +69,11 @@ public class ClassificaMatricules {
                         if (validador1 >= '0' && validador1 <= '9') {
                                 return true;
                         } else {
-                                System.out.println("No és una matrícula italiana vàlida");
+                                
                                 return false;
                         }
                 } else {
-                        System.out.println("No és una matrícula italiana vàlida");
+                        
                         return false;
                 }
         }
