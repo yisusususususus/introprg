@@ -12,7 +12,7 @@ public class Log {
         public static String printError(String text) throws IOException {
                 contador += 1;
                 String cami = "./log.txt";
-                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami));
+                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami,true));
                 sortida.write("[" + contador + "] "+"ERROR: " + text);
                 sortida.newLine();
                 sortida.close();
@@ -22,7 +22,7 @@ public class Log {
         public static String printWarning(String text) throws IOException {
                 contador += 1;
                 String cami = "./log.txt";
-                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami));
+                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami,true));
                 sortida.write("[" + contador + "] "+"WARNING: " + text);
                 sortida.newLine();
                 sortida.close();
@@ -32,7 +32,7 @@ public class Log {
         public static String printInfo(String text) throws IOException {
                 contador += 1;
                 String cami = "./log.txt";
-                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami));
+                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami,true));
                 sortida.write("[" + contador + "] "+"INFO: " + text);
                 sortida.newLine();
                 sortida.close();
@@ -42,7 +42,7 @@ public class Log {
         public static String printDebug(String text) throws IOException {
                 contador += 1;
                 String cami = "./log.txt";
-                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami));
+                BufferedWriter sortida = new BufferedWriter(new FileWriter(cami,true));
                 sortida.write("[" + contador + "] "+"DEBUG: " + text);
                 sortida.newLine();
                 sortida.close();
