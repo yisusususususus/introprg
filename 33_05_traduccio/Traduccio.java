@@ -1,65 +1,54 @@
 /*
- * programa que simula un lloro que recorda les frases que li han dit
+ * Programa que que envia un fitxer origen que despres amb el fitxer traduccio es comparan entre ells
+ * I se substitueix les linies que siguin igual entre elles i es guarda en el fitxer destinacio
  */
-// XXX aquí tots els imports. N'hi ha 5!
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 import java.io.FileWriter;
 import java.io.BufferedWriter;
 public class Traduccio {
-    public static void main(String[] args) throws IOException {
-        String cami = "records.txt";
-        processaEntrada(cami);
-        System.out.println("D'acord");
-        mostraRecords(cami);
-        System.out.println("Adéu");
-    }
-
-    /**
-     * Demana frases per entrada estàndard i les guarda a un fitxer
-     * @param nomFitxer: nom del fitxer
-     */
-    public static void processaEntrada(final String nomFitxer) throws IOException {
-        
-        System.out.println("El lloro pregunta paraula:");
-        String text = Entrada.readLine();
-        
-        BufferedWriter input = new BufferedWriter(new FileWriter(nomFitxer));
-        while (!text.isBlank()) {
-        text = text.strip();
-        System.out.println("El lloro registra: " + text);
-        
-        input.write(text);
-        input.newLine();
-        
-        System.out.println("El lloro pregunta paraula:");
-        text = Entrada.readLine();
-       
-        
-        }
-        input.close();
+    public static void main(String[] args) throws IOException { 
+        String origen = args[0];
+        String traduccio = args[1];
+        String destinacio = args[2];
+        tradueix(origen, traduccio, destinacio);
         
     }
 
-    /**
-     * Mostra el contingut del fitxer amb nom nomFitxer
-     * @param nomFitxer: el nom del fitxer del que es mostrarà el contingut
-     */
-    public static void mostraRecords(final String nomFitxer) throws IOException {
-        BufferedReader input = new BufferedReader(new FileReader(nomFitxer));
-        String primera_palabra = input.readLine();
-        if (null == primera_palabra) {
-                System.out.println("El lloro no recorda res");
-        } else {
-        System.out.println("El lloro recorda: " + primera_palabra);
-         while (true) {
-            String linia = input.readLine();                        
-            if (null == linia) break;
-            System.out.println("El lloro recorda: " + linia);
-        }
+    public static void tradueix(String fitxerOrigen, String fitxerTraduccio, String fitxerDestinacio) throws IOException {
+        FileReader fileReader = new FileReader(fitxerOrigen);
+        BufferedReader input = new BufferedReader(fileReader);
+        BufferedWriter sortida = new BufferedWriter(new FileWriter(fitxerDestinacio));
+                while (true) {
+                        String linia = input.readLine();
+                        if (null == linia) break;
+                        String nuevalinia = tradueixLinia(linia, fitxerTraduccio);
+                        sortida.write(nuevalinia);
+                        sortida.newLine();
+                            
+                }
+                sortida.close();
+                
         input.close();
-        }
     }
+        
+        
+        
+    public static String tradueixLinia(String linia, String fitxerTraduccio) throws IOException {
+        FileReader fileReader = new FileReader(fitxerTraduccio);
+        BufferedReader input = new BufferedReader(fileReader);
+                while (true) {
+                        String liniatraduccio = input.readLine();
+                        if (null == liniatraduccio) break;
+                        String[] arraylinia  = liniatraduccio.split(",");
+                        linia = linia.replace(arraylinia[0],arraylinia[1]);
+                        
+                }
+                input.close();
+                return linia;
+        
+    }
+        
 
 }
