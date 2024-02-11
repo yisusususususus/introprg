@@ -35,7 +35,11 @@ public class ClassificaMatricules {
         } 
         
         public static boolean matriculaItalianaValida(String matricula) {
-                if (matricula.length() == 7 && !matricula.isBlank()) {
+                
+                if (matricula.length() != 7 && matricula.isBlank()) {
+                        return false;
+                } 
+                
                         char primer = matricula.charAt(0);
                         char segon = matricula.charAt(1);
                         char tercer = matricula.charAt(2);
@@ -44,11 +48,11 @@ public class ClassificaMatricules {
                         char sext = matricula.charAt(5);
                         char septim = matricula.charAt(6);
                         if (esLletraValidaPerMatriculaItaliana (primer) && esLletraValidaPerMatriculaItaliana (segon) && esLletraValidaPerMatriculaItaliana1 (tercer) && esLletraValidaPerMatriculaItaliana1 (quart) && esLletraValidaPerMatriculaItaliana1 (quint) && esLletraValidaPerMatriculaItaliana (sext) && esLletraValidaPerMatriculaItaliana (septim)) {
-                        
+                        return true; 
                         }
                         
-                }
-                return true; 
+                
+                return false;
         }
         
         public static boolean esLletraValidaPerMatriculaItaliana(char validador) {
