@@ -50,7 +50,6 @@ public class ClassificaMatricules {
                         if (esLletraValidaPerMatriculaItaliana (primer) && esLletraValidaPerMatriculaItaliana (segon) && esLletraValidaPerMatriculaItaliana1 (tercer) && esLletraValidaPerMatriculaItaliana1 (quart) && esLletraValidaPerMatriculaItaliana1 (quint) && esLletraValidaPerMatriculaItaliana (sext) && esLletraValidaPerMatriculaItaliana (septim)) {
                         return true; 
                         }
-                        
                 
                 return false;
         }
