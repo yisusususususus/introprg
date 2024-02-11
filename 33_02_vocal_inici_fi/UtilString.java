@@ -1,5 +1,6 @@
 /*
-*
+* Aqueste UtilString et mira totes les vocals posibles
+* i despres depenent de si es una vocal d'aquesta llista et retornara true o false
 */
 public class UtilString {
         public static boolean esVocal(char vocal) {
