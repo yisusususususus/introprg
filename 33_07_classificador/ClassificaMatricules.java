@@ -36,7 +36,7 @@ public class ClassificaMatricules {
         
         public static boolean matriculaItalianaValida(String matricula) {
                 
-                if (matricula.length() != 7 && matricula.isBlank()) {
+                if (matricula.length() != 7) {
                         return false;
                 } 
                 
