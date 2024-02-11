@@ -47,7 +47,7 @@ public class ClassificaMatricules {
                         
                         }
                 }
-                return false; 
+                return true; 
         }
         
         public static boolean esLletraValidaPerMatriculaItaliana(char validador) {
