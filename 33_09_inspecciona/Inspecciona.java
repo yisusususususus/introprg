@@ -54,7 +54,8 @@ public class Inspecciona {
                                         } else {
                                                 System.out.println("directori buit");
                                         } 
-                                } else if (fitxer.isFile()) {
+                                } 
+                                if (fitxer.isFile()) {
                                         if (fitxer.length() > 0) {
                                                 System.out.print(" fitxer de mida en bytes: " + fitxer.length());
                                                 
