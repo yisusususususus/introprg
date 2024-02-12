@@ -7,6 +7,8 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.io.FileWriter;
 import java.io.BufferedWriter;
+import java.util.HashSet;
+import java.util.Set;
 public class ClassificaMatricules {
     public static void main(String[] args) throws IOException {
         String llegides = "llegides.txt";
@@ -15,6 +17,8 @@ public class ClassificaMatricules {
         BufferedWriter sortida = new BufferedWriter(new FileWriter(italiane,true));
         String desconegut = "desconegudes.txt";
         BufferedWriter sortida1 = new BufferedWriter(new FileWriter(desconegut, true));
+        
+        Set matriculesItalianesValides = new HashSet(); 
         
         while (true) {
                 String matricula = llegir.readLine();
