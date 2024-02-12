@@ -17,6 +17,7 @@ public class Inspecciona {
                         String camins = args[i];
                         File fitxer = new File(camins);
                         String argument = "Processant argument: " + camins; 
+                        System.out.println(argument);
                         for (int j = 0; j < argument.length(); j++) {
                               System.out.print("="); 
                               
