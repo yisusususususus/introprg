@@ -36,9 +36,9 @@ public class Inspecciona {
                                         System.out.print("-");
                                 }
                                 if (fitxer.canExecute()) {
-                                        System.out.print("x");
+                                        System.out.print("x ");
                                 } else if (!fitxer.canExecute()) {
-                                        System.out.print("-");
+                                        System.out.print("- ");
                                 }
                                 if (fitxer.isDirectory()) {
                                         String[] ficheros = fitxer.list();
