@@ -51,7 +51,9 @@ public class Inspecciona {
                                                         } else {
                                                                 System.out.print(", " + ficheros[f]);
                                                         }
+                                                        
                                                 }
+                                                System.out.println();
                                         } else {
                                                 System.out.println("directori buit");
                                         } 
