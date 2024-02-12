@@ -43,7 +43,7 @@ public class Inspecciona {
                                 if (fitxer.isDirectory()) {
                                         String[] ficheros = fitxer.list();
                                         Arrays.sort(ficheros);
-                                        if (fitxer.length() > 0) {
+                                        if (ficheros.length > 0) {
                                                 System.out.print("directori que conté: ");
                                                 for (int f = 0; ficheros.length > f; f++) {
                                                         if (f == 0) {
