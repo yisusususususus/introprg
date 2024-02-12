@@ -60,7 +60,7 @@ public class Inspecciona {
                                 } 
                                 if (fitxer.isFile()) {
                                         if (fitxer.length() > 0) {
-                                                System.out.print(" fitxer de mida en bytes: " + fitxer.length());
+                                                System.out.println("fitxer de mida en bytes: " + fitxer.length());
                                                 
                                                 if (args[i].contains("java") || args[i].contains("txt")) { 
                                                 System.out.println("Amb els continguts:");
