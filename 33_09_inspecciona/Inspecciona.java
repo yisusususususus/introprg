@@ -58,7 +58,7 @@ public class Inspecciona {
                                         if (fitxer.length() > 0) {
                                                 System.out.print(" fitxer de mida en bytes: " + fitxer.length());
                                                 
-                                                if (args[i].contains("java") || args[i].contains("txt")) 
+                                                if (args[i].contains("java") || args[i].contains("txt")) { 
                                                 System.out.println("Amb els continguts:");
                                                 FileReader fileReader = new FileReader(fitxer);
                                                 BufferedReader input = new BufferedReader(fileReader);
@@ -66,6 +66,7 @@ public class Inspecciona {
                                                         String linia = input.readLine();
                                                         if (null == linia) break;
                                                         System.out.println("|" + linia + "|");
+                                        }
                                         }
                                         } else {
                                                 System.out.println("fitxer buit");
