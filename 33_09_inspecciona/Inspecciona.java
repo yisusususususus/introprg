@@ -13,7 +13,7 @@ import java.io.File;
 import java.util.Arrays;
 public class Inspecciona {
         public static void main(String[] args) throws IOException {
-                for (int i = 0; i >= args.length; i++) {
+                for (int i = 0; i < args.length; i++) {
                         String camins = args[i];
                         File fitxer = new File(camins);
                         String argument = "Processant argument: " + camins; 
