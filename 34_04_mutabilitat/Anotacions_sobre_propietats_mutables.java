@@ -4,7 +4,7 @@ Anotacions sobre propietats mutables
 
 * Autor/a: Jesús Fortuño Blanco
 
-* Data: 15/02/2024
+* Data: 19/02/2024
 
 Introducció
 ===========
@@ -31,13 +31,13 @@ Pregunta 1. Obtenir
 ===================
 
 Per consultar (llegir, obtenir) el valor d'una propietat de la instància,
-cal XXX.
+cal utilitzar l'expressio nomInstancia.nomPropietat, que en aquest cas seria renat.vides.
 
 Pregunta 2. Assignar
 ====================
 
 Per canviar (escriure, assignar) el valor d'una propietat de la instància,
-cal XXX
+cal utilitzar l'expressio nomInstancia.nomPropietat = nouValor, que en aquest cas seria renat.vides= nouValor
 
 Pregunta 3. Valors absurds
 ==========================
@@ -49,4 +49,4 @@ A la pregunta següent:
     evitar fent servir els coneixements de programació estructurada i
     modular que hem treballat fins ara?
 
-La meva resposta és: XXX
+La meva resposta és: Si, per la ultima explicacio de la propietats protegides, podríem afegir una comprovació condicional abans de la resta, assegurant-nos que el nombre de vides mai sigui inferior a zero.
