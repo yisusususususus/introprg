@@ -43,13 +43,13 @@ Disposem ara de dos fitxers amb codi:
 Pregunta 1. On està el ``main()``
 =================================
 
-El punt d'entrada ``main()`` d'aquest programa es troba al fitxer GatRenat, pero el UsaGatRenat tambe te el seu main().
+El punt d'entrada ``main()`` d'aquest programa es troba al fitxer GatRenat.
 
 Pregunta 2. Distingint dos ``main()``
 =====================================
 
 Ara tenim dos fitxers amb ``main()``. Java pot saber quin dels dos volem
-executar gracies el GatRenat no depent de ningu fitxer i el segon fitxer depent del GatRenat.
+executar gracies en el usagatrenat de la linea 3, on es crea una instancia de la classe gatrenat i crida al seu main().
 
 Pregunta 3. Definició de la classe
 ==================================
@@ -59,9 +59,9 @@ La classe del gat Renat està definida al fitxer GatRenat perque es el principal
 Pregunta 4. Quants programes
 ============================
 
-El nombre de programes que es podrien construir fent ús de la definició del gat Renat és 2.
+El nombre de programes que es podrien construir fent ús de la definició del gat Renat és infinit.
 
-Penso això perquè XX
+Penso això perquè la definicio de la classe gatrenat no esta limitada, permet la reutilitzacio en diverses situacions.
 
 Pregunta 5. Eliminant ``main()``
 ================================
