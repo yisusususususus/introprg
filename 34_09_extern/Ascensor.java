@@ -4,5 +4,5 @@
 */
 
 public class Ascensor {
-    public int pis;
+    public int pis = -1;
 }
