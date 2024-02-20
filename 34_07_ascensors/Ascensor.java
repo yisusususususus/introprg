@@ -17,7 +17,7 @@ public class Ascensor {
     public static void main(String[] args) {
         int quants = 0; // por defecto, si no se proporciona un argumento, se considera 0 ascensores
 
-        if (args.length > 0 && args[0].matches("\\d+")) {
+        if (args.length < 2 && args[0].matches("\\d+")) {
             quants = Integer.parseInt(args[0]);
         }
 
