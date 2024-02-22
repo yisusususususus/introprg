@@ -3,7 +3,7 @@
  * El resultat sera les vides que te i la seva posicio
  */
 public class GatRenat {
-        public int vides = 7;
+        private int vides = 7;
         public int getVides(){
                 return vides;
         }
