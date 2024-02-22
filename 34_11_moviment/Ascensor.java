@@ -5,5 +5,5 @@
 
 public class Ascensor {
     public int pis = -1;
-    String moviment = "aturat";
+    public String moviment = "aturat";
 }
