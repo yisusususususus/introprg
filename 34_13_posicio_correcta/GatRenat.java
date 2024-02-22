@@ -7,6 +7,11 @@ public class GatRenat {
         public int getVides(){
                 return vides;
         }
+        public void setVides(int novesVides) {   // modifica el nombre de vides si ens donen un de vàlid
+                if (novesVides >= 0) {
+                    vides = novesVides;
+                }
+        }
         private String posicio = "estirat";
         public String getPosicio() {
                 return posicio;
