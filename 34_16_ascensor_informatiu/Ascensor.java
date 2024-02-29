@@ -3,22 +3,25 @@
 * El resultat seria el pis i moviment de inici i final i despres l'estat del ascensor
 */
 public class Ascensor {
-        private String pis = "-1";
+        private int pis = -1;
         private boolean abaix = true;
         private boolean adalt = true;
         private boolean aturat = true;
         private boolean moviment1 = true;
         private boolean pujant = true;
         private boolean baixant = true;
-        public String getPis() {
+        public int getPis() {
                 return pis;
         }
         public void setPis(String novesPis) {
-                if (novesPis.equals("1") || novesPis.equals("2") || novesPis.equals("3") || novesPis.equals("4") || novesPis.equals("5") || novesPis.equals("6") || novesPis.equals("7") || novesPis.equals("8") || novesPis.equals("9")) {
+                if (novesPis.equals("planta baixa")) {
                 
-                        pis = novesPis;
-                } else if (novesPis.equals("planta baixa")) {
-                        pis = "-1";
+                        pis = -1;
+                } else {
+                        int pisInt = Integer.parseInt(novesPis);
+                        if  (pisInt >= 1 && pisInt <= 9)  {
+                                pis = pisInt;
+                        } 
                 }
         }
         private String moviment = "aturat";
