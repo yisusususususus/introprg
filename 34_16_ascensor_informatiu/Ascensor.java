@@ -7,7 +7,6 @@ public class Ascensor {
         private boolean abaix = true;
         private boolean adalt = false;
         private boolean aturat = true;
-        private boolean moviment1 = false;
         private boolean pujant = false;
         private boolean baixant = false;
         public boolean esAbaix () {
@@ -32,7 +31,7 @@ public class Ascensor {
                 }
         }
         public boolean esEnMoviment () {
-                if (moviment.equals("pujant") || moviment.equals("pujant")) {
+                if (moviment.equals("pujant") || moviment.equals("baixant")) {
                         return true;
                 } else {
                         return false;
