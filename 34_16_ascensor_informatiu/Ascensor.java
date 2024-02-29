@@ -32,7 +32,7 @@ public class Ascensor {
                 }
         }
         public boolean esEnMoviment () {
-                if (moviment.equals("en moviment")) {
+                if (moviment.equals("pujant") || moviment.equals("pujant")) {
                         return true;
                 } else {
                         return false;
