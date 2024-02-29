@@ -3,13 +3,22 @@
 * El resultat et diu com esta el GatRenat depenent de la seva postura 
 */
 public class GatRenat {
+        private int vides = 7;
         private String Aixecat = "ja m'aixeco";
         private String Seu = "ja m'assec";
         private String Estirat = "ja m'estiro";
         private boolean esAssegut = true;
         private boolean esEstirat = false;
         private boolean esDret = false;
-
+        public int getVides(){
+                return vides;
+        }
+        public void setVides(int novesVides) {   // modifica el nombre de vides si ens donen un de vàlid
+        if (novesVides >= 0) {
+                    vides = novesVides;
+                    
+        }
+        }
         public String seu() {
                 String res = "passo de fer res";
                 if(!esAssegut){
