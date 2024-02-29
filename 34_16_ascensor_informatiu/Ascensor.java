@@ -14,8 +14,11 @@ public class Ascensor {
                 return pis;
         }
         public void setPis(String novesPis) {
-                if (novesPis.equals("1") || novesPis.equals("2") || novesPis.equals("3") || novesPis.equals("4") || novesPis.equals("5") || novesPis.equals("6") || novesPis.equals("7") || novesPis.equals("8") || novesPis.equals("9") || novesPis.equals("planta baixa")) {
+                if (novesPis.equals("1") || novesPis.equals("2") || novesPis.equals("3") || novesPis.equals("4") || novesPis.equals("5") || novesPis.equals("6") || novesPis.equals("7") || novesPis.equals("8") || novesPis.equals("9")) {
+                
                         pis = novesPis;
+                } else if (novesPis.equals("planta baixa")) {
+                        pis = "-1";
                 }
         }
         private String moviment = "aturat";
