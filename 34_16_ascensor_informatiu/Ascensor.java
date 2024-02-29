@@ -67,7 +67,7 @@ public class Ascensor {
                 return moviment;
         }
         public void setMoviment(String novesMoviment) {
-                if (novesMoviment.equals("aturat") || novesMoviment.equals("pujant") || novesMoviment.equals("baixant") || novesMoviment.equals("abaix") || novesMoviment.equals("adalt") || novesMoviment.equals("en moviment")) {
+                if (novesMoviment.equals("aturat") || novesMoviment.equals("pujant") || novesMoviment.equals("baixant")) {
                         moviment = novesMoviment;
                 }
         }
