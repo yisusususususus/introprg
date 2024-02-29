@@ -18,26 +18,46 @@ public class Ascensor {
                 }
         }
         public boolean esAdalt () {
-                return adalt;
+                if (pis == 10) {
+                        return adalt = true;
+                } else {
+                        return adalt = false;
+                }
         }
         public boolean esAturat () {
-                return aturat;
+                if (moviment.equals("aturat")) {
+                        return aturat = true;
+                } else {
+                        return aturat = false;
+                }
         }
         public boolean esEnMoviment () {
-                return moviment1;
+                if (moviment.equals("en moviment")) {
+                        return moviment1 = true;
+                } else {
+                        return moviment1 = false;
+                }
         }
         public boolean esPujant () {
-                return pujant;
+                if (moviment.equals("pujant")) {
+                        return pujant = true;
+                } else {
+                        return pujant = false;
+                }
         }
         public boolean esBaixant () {
-                return baixant;
+                if (moviment.equals("baixant")) {
+                        return baixant = true;
+                } else {
+                        return baixant = false;
+                }
         }
                 
         public int getPis() {
                 return pis;
         }
         public void setPis(int novesPis) {
-                if (novesPis >= 1 && novesPis <= 9) {
+                if (novesPis >= 1 && novesPis <= 10) {
                         pis = novesPis;
                 }
         }
