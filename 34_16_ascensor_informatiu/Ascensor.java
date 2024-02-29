@@ -5,11 +5,11 @@
 public class Ascensor {
         private int pis = -1;
         private boolean abaix = true;
-        private boolean adalt = true;
+        private boolean adalt = false;
         private boolean aturat = true;
-        private boolean moviment1 = true;
-        private boolean pujant = true;
-        private boolean baixant = true;
+        private boolean moviment1 = false;
+        private boolean pujant = false;
+        private boolean baixant = false;
         public boolean esAbaix () {
                 if (pis == -1) {
                         return true;
