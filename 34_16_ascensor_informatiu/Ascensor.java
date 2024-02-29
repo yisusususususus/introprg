@@ -12,44 +12,44 @@ public class Ascensor {
         private boolean baixant = true;
         public boolean esAbaix () {
                 if (pis == -1) {
-                        return abaix = true;
+                        return true;
                 } else {
-                        return abaix = false;
+                        return false;
                 }
         }
         public boolean esAdalt () {
                 if (pis == 10) {
-                        return adalt = true;
+                        return true;
                 } else {
-                        return adalt = false;
+                        return false;
                 }
         }
         public boolean esAturat () {
                 if (moviment.equals("aturat")) {
-                        return aturat = true;
+                        return true;
                 } else {
-                        return aturat = false;
+                        return false;
                 }
         }
         public boolean esEnMoviment () {
                 if (moviment.equals("en moviment")) {
-                        return moviment1 = true;
+                        return true;
                 } else {
-                        return moviment1 = false;
+                        return false;
                 }
         }
         public boolean esPujant () {
                 if (moviment.equals("pujant")) {
-                        return pujant = true;
+                        return true;
                 } else {
-                        return pujant = false;
+                        return false;
                 }
         }
         public boolean esBaixant () {
                 if (moviment.equals("baixant")) {
-                        return baixant = true;
+                        return true;
                 } else {
-                        return baixant = false;
+                        return false;
                 }
         }
                 
