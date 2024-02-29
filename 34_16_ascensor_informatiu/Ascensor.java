@@ -13,17 +13,12 @@ public class Ascensor {
         public int getPis() {
                 return pis;
         }
-        public void setPis(String novesPis) {
-                if (novesPis.equals("planta baixa")) {
-                
-                        pis = -1;
-                } else {
-                        int pisInt = Integer.parseInt(novesPis);
-                        if  (pisInt >= 1 && pisInt <= 9)  {
-                                pis = pisInt;
-                        } 
+        public void setPis(int novesPis) {
+                if (novesPis >= 1 && novesPis <= 9) {
+                        pis = novesPis;
                 }
         }
+
         private String moviment = "aturat";
         public String getMoviment() {
                 return moviment;
