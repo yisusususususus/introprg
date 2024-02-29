@@ -56,7 +56,7 @@ public class Ascensor {
                 return pis;
         }
         public void setPis(int novesPis) {
-                if (novesPis >= 1 && novesPis <= 10) {
+                if (novesPis >= 0 && novesPis <= 10) {
                         pis = novesPis;
                 }
         }
