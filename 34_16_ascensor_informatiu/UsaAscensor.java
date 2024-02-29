@@ -9,7 +9,12 @@ public class UsaAscensor {
         System.out.println("Pis inicial: " + ascensor.getPis());
         System.out.println("Moviment inicial: " + ascensor.getMoviment());
         System.out.println("Introdueix nou pis:");
-        ascensor.setPis(Integer.parseInt(Entrada.readLine()));
+        
+        String text = Entrada.readLine();
+        if (Character.isDigit(text.charAt(0))) {
+                 int text1 = Integer.parseInt(text);
+                 ascensor.setPis(text1);       
+        }
 
         System.out.println("Introdueix nou moviment:");
         ascensor.setMoviment(Entrada.readLine());
