@@ -10,6 +10,29 @@ public class Ascensor {
         private boolean moviment1 = true;
         private boolean pujant = true;
         private boolean baixant = true;
+        public boolean esAbaix () {
+                if (pis == -1) {
+                        return abaix = true;
+                } else {
+                        return abaix = false;
+                }
+        }
+        public boolean esAdalt () {
+                return adalt;
+        }
+        public boolean esAturat () {
+                return aturat;
+        }
+        public boolean esEnMoviment () {
+                return moviment1;
+        }
+        public boolean esPujant () {
+                return pujant;
+        }
+        public boolean esBaixant () {
+                return baixant;
+        }
+                
         public int getPis() {
                 return pis;
         }
