@@ -8,9 +8,13 @@ public class GatRenat {
         private String Aixecat = "ja m'aixeco";
         private String Seu = "ja m'assec";
         private String Estirat = "ja m'estiro";
-        private boolean esAssegut = true;
-        private boolean esEstirat = false;
+        private boolean esEstirat = true;
         private boolean esDret = false;
+        private boolean esAssegut = false;
+        private boolean dret = true;
+        private boolean estirat = true;
+        private boolean assegut = true;
+        
         public int getVides(){
                 return vides;
         }
@@ -59,5 +63,34 @@ public class GatRenat {
                 }
                 return res;
 
+        }
+         public boolean esDret(){
+                if (posicio.equals("dret")){
+                        dret = true;
+                } else {
+                        dret = false;   
+                }
+                return dret;
+         
+        }
+        public boolean esAssegut(){
+                if (posicio.equals("assegut")){
+                        assegut = true;
+                } else {
+                        assegut = false;   
+                }
+                
+                return assegut;
+         
+        }
+        public boolean esEstirat(){
+                if (posicio.equals("estirat")){
+                        estirat = true;
+                } else {
+                        estirat = false;   
+                }
+                
+                return estirat;
+         
         }
 }
