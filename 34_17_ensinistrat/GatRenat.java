@@ -14,6 +14,7 @@ public class GatRenat {
         private boolean dret = true;
         private boolean estirat = true;
         private boolean assegut = true;
+        private boolean viu = true;
         
         public int getVides(){
                 return vides;
@@ -64,7 +65,7 @@ public class GatRenat {
                 return res;
 
         }
-         public boolean esDret(){
+        public boolean esDret(){
                 if (posicio.equals("dret")){
                         dret = true;
                 } else {
@@ -92,5 +93,13 @@ public class GatRenat {
                 
                 return estirat;
          
+        }
+        public boolean esViu(){ 
+                if (vides>0){
+                        viu = true;
+                } else {
+                        viu = false;   
+                }
+                return viu;    
         }
 }
