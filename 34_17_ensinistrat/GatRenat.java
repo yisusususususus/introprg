@@ -38,6 +38,9 @@ public class GatRenat {
                         esEstirat = false;
                         esDret=false;
                         esAssegut=true;
+                        estirat = false;
+                        dret=false;
+                        assegut=true;
                         return Seu;
                 }
                 return res;
@@ -49,6 +52,9 @@ public class GatRenat {
                         esEstirat = true;
                         esDret=false;
                         esAssegut=false;
+                        estirat = true;
+                        dret=false;
+                        assegut=false;
                         return Estirat;
                 }
                 return res;
@@ -60,6 +66,9 @@ public class GatRenat {
                         esEstirat = false;
                         esDret=true;
                         esAssegut=false;
+                        estirat = false;
+                        dret=true;
+                        assegut=false;
                         return Aixecat;
                 }
                 return res;
