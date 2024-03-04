@@ -34,7 +34,7 @@ public class GatRenat {
         }
         public String seu() {
                 String res = "passo de fer res";
-                if(!esAssegut){
+                if(!assegut){
                         esEstirat = false;
                         esDret=false;
                         esAssegut=true;
@@ -48,7 +48,7 @@ public class GatRenat {
 
         public String estirat() {
                 String res = "passo de fer res";
-                if(!esEstirat){
+                if(!estirat){
                         esEstirat = true;
                         esDret=false;
                         esAssegut=false;
@@ -62,7 +62,7 @@ public class GatRenat {
         
         public String aixecat() {   
                 String res = "passo de fer res";
-                if(!esDret){
+                if(!dret){
                         esEstirat = false;
                         esDret=true;
                         esAssegut=false;
