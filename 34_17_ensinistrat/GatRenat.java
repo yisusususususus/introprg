@@ -8,9 +8,6 @@ public class GatRenat {
         private String Aixecat = "ja m'aixeco";
         private String Seu = "ja m'assec";
         private String Estirat = "ja m'estiro";
-        private boolean esEstirat = true;
-        private boolean esDret = false;
-        private boolean esAssegut = false;
         private boolean dret = false;
         private boolean estirat = true;
         private boolean assegut = false;
@@ -35,9 +32,6 @@ public class GatRenat {
         public String seu() {
                 String res = "passo de fer res";
                 if(!assegut){
-                        esEstirat = false;
-                        esDret=false;
-                        esAssegut=true;
                         estirat = false;
                         dret=false;
                         assegut=true;
@@ -49,9 +43,6 @@ public class GatRenat {
         public String estirat() {
                 String res = "passo de fer res";
                 if(!estirat){
-                        esEstirat = true;
-                        esDret=false;
-                        esAssegut=false;
                         estirat = true;
                         dret=false;
                         assegut=false;
@@ -63,9 +54,6 @@ public class GatRenat {
         public String aixecat() {   
                 String res = "passo de fer res";
                 if(!dret){
-                        esEstirat = false;
-                        esDret=true;
-                        esAssegut=false;
                         estirat = false;
                         dret=true;
                         assegut=false;
