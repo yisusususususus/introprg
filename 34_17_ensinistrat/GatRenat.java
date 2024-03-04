@@ -31,7 +31,8 @@ public class GatRenat {
         }
         public String seu() {
                 String res = "passo de fer res";
-                if(!assegut){
+                if(!posicio.equals("assegut")){
+                        posicio = "assegut";
                         estirat = false;
                         dret=false;
                         assegut=true;
@@ -42,7 +43,8 @@ public class GatRenat {
 
         public String estirat() {
                 String res = "passo de fer res";
-                if(!estirat){
+                if(!posicio.equals("estirat")){
+                        posicio="estirat";
                         estirat = true;
                         dret=false;
                         assegut=false;
@@ -53,7 +55,8 @@ public class GatRenat {
         
         public String aixecat() {   
                 String res = "passo de fer res";
-                if(!dret){
+                if(!posicio.equals("dret")){
+                        posicio="dret";
                         estirat = false;
                         dret=true;
                         assegut=false;
@@ -63,40 +66,24 @@ public class GatRenat {
 
         }
         public boolean esDret(){
-                if (posicio.equals("dret")){
-                        dret = true;
-                } else {
-                        dret = false;   
-                }
+               
                 return dret;
          
         }
         public boolean esAssegut(){
-                if (posicio.equals("assegut")){
-                        assegut = true;
-                } else {
-                        assegut = false;   
-                }
+                
                 
                 return assegut;
          
         }
         public boolean esEstirat(){
-                if (posicio.equals("estirat")){
-                        estirat = true;
-                } else {
-                        estirat = false;   
-                }
+               
                 
                 return estirat;
          
         }
         public boolean esViu(){ 
-                if (vides>0){
-                        viu = true;
-                } else {
-                        viu = false;   
-                }
+               
                 return viu;    
         }
 }
