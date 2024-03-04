@@ -11,9 +11,9 @@ public class GatRenat {
         private boolean esEstirat = true;
         private boolean esDret = false;
         private boolean esAssegut = false;
-        private boolean dret = true;
+        private boolean dret = false;
         private boolean estirat = true;
-        private boolean assegut = true;
+        private boolean assegut = false;
         private boolean viu = true;
         
         public int getVides(){
