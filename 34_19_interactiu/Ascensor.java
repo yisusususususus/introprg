@@ -11,63 +11,61 @@ public class Ascensor {
         private boolean baixant = false;
         
         public boolean arrencaAmunt() {
-                if (aturat) {
-                        aturat = false;
-                        pujant = true;
-                        baixant = false;
-                return true;
+                if (esAturat()) {
+                       moviment="pujant";
+                       return true;
                 }
                 return false;
         }
         public boolean arrencaAbaix() {
-                if (aturat) {
-                        aturat = false;
-                        pujant = false;
-                        baixant = true;
-                        return true;
+                if (esAturat()) {
+                       moviment="baixant";
+                       return true;
                 }
         return false;
         }
         public int seguentPis() {
-                if (aturat) {
+                if (pis < 10 && esPujant()) {
+                        pis++;
+                        return pis;
+                } else if (pis == 10 && esPujant()) {
+                        
+                        moviment="baixant";
+                        return pis;
+                } else if (pis > -1 && esBaixant() ) {
+                        pis--;
+                        return pis;
+                } else if (pis == -1 && esBaixant() ) {
+                        moviment="pujant";
                         return pis;
                 }
-                if (pujant) {
-                        if (pis == 9) {
-                                pujant = false;
-                                baixant = true;
-                                return pis;
-                        } else {
-                                return ++pis;
-                        }
-                } else if (baixant) {
-                        if (pis == 0) {
-                                baixant = false;
-                                pujant = true;
-                                return pis;
-                        } else {
-                                return --pis;
-                        }
-                }
-        return pis; // En caso de error
+                return pis;
         }
-        public void aturat() {
-                aturat = true;
-                pujant = false;
-                baixant = false;
+                
+                
+               
+       
+        public boolean aturat() {
+                if(esAturat()){
+                        return false;
+                }else{
+                        moviment="aturat";
+                        return true;
+                }
+        
         }
         public String comEsta() {
                 String estat = "";
-                if (aturat) {
+                if (esAturat()) {
                         estat = "aturat";
-                } else if (pujant) {
+                } else if (esPujant()) {
                         estat = "pujant";
-                } else if (baixant) {
+                } else if (esBaixant()) {
                         estat = "baixant";
                 }
                 return estat + " al pis " + pis;
         }
-        public boolean esAbaix () {
+        public boolean esAbaix() {
                 if (pis == -1) {
                         return true;
                 } else {
