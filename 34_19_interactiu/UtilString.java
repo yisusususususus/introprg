@@ -30,10 +30,10 @@ public class UtilString {
             }  
        }
        if (esEnter){
-                System.out.println("És enter");
+                
                 return true;
        } else {
-                System.out.println("No és enter");
+                
                 return false;
        }
        }                 
