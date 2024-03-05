@@ -20,7 +20,7 @@ public class GatRenat {
 
         
         public String mor() {
-                if (viu) {
+                if (esViu()) {
                     vides--;
                     if (vides > 0) {
                         return "auch";
