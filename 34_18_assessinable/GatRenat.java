@@ -49,13 +49,17 @@ public class GatRenat {
         }
 
         public String reviu(int numVides) {
-                if (numVides < 1) {
-                    return "...";
-                } else {
+                String devolver = "";
+                if (esViu()) {
+                    devolver = "...";
+                } else if(!esViu() && numVides>=1){
                     vides = numVides;
                     viu = true;
-                    return "guai!";
+                    devolver = "guai!";
+                }else{
+                        devolver = "...";
                 }
+                return devolver;
         }
         
         public int getVides(){
