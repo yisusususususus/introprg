@@ -26,6 +26,7 @@ public class GatRenat {
                         return "auch";
                     } else {
                         viu = false;
+                        vides = 0;
                         return "ximpún";
                     }
                 } else {
