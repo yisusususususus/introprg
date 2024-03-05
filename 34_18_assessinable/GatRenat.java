@@ -36,11 +36,11 @@ public class GatRenat {
         public String reviu() {
                 String devolver = "";
                 vides=0;
-                if (!viu) {
+                if (!esViu()) {
                     vides=1;
                     viu = true;
                     devolver= "guai!";
-                } else if (viu){
+                } else if (esViu()){
                     devolver = "...";
                 }
                 return devolver;
