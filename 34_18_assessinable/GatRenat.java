@@ -42,8 +42,6 @@ public class GatRenat {
                     devolver= "guai!";
                 } else if (viu){
                     devolver = "...";
-                }else if (vides==0){
-                        vides=0;
                 }
                 return devolver;
                 
