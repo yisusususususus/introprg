@@ -35,7 +35,7 @@ public class GatRenat {
 
         public String reviu() {
                 if (!viu) {
-                    vides++;
+                    vides=0;
                     viu = true;
                     return "guai!";
                 } else {
@@ -47,7 +47,7 @@ public class GatRenat {
                 if (numVides < 1) {
                     return "...";
                 } else {
-                    vides += numVides;
+                    vides = numVides;
                     viu = true;
                     return "guai!";
                 }
