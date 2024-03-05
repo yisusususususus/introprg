@@ -34,8 +34,8 @@ public class GatRenat {
         }
 
         public String reviu() {
-                if (!viu) {
-                    vides=0;
+                if (!viu && vides<=0) {
+                    vides=1;
                     viu = true;
                     return "guai!";
                 } else {
