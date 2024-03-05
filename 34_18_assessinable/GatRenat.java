@@ -49,7 +49,7 @@ public class GatRenat {
         }
 
         public String reviu(int numVides) {
-                if (numVides < 1) {
+                if (numVides <= 1) {
                     return "...";
                 } else {
                     vides = numVides;
