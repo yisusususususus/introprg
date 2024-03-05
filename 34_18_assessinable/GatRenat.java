@@ -22,7 +22,7 @@ public class GatRenat {
         public String mor() {
                 if (viu) {
                     vides--;
-                    if (vides >= 0) {
+                    if (vides > 0) {
                         return "auch";
                     } else {
                         viu = false;
@@ -34,17 +34,17 @@ public class GatRenat {
         }
 
         public String reviu() {
-                if (!viu && vides==1) {
+                String devolver = "";
+                if (!viu) {
                     vides=1;
                     viu = true;
-                    return "guai!";
+                    devolver= "guai!";
                 } else if (viu){
-                    return "...";
+                    devolver = "...";
                 }else if (vides==0){
                         vides=0;
-                        return "...";
                 }
-                return "...";
+                return devolver;
                 
         }
 
