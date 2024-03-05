@@ -140,7 +140,9 @@ public class GatRenat {
          
         }
         public boolean esViu(){ 
-               
-                return viu;    
+               if (vides > 0) {
+                return true;    
+                }
+                return false;
         }
 }
