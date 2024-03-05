@@ -35,6 +35,7 @@ public class GatRenat {
 
         public String reviu() {
                 String devolver = "";
+                vides=0;
                 if (!viu) {
                     vides=1;
                     viu = true;
