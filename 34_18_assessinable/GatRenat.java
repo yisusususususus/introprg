@@ -34,13 +34,18 @@ public class GatRenat {
         }
 
         public String reviu() {
-                if (!viu && vides<=0) {
+                if (!viu) {
                     vides=1;
                     viu = true;
                     return "guai!";
-                } else {
+                } else if (viu){
                     return "...";
+                }else if (vides==0){
+                        vides=0;
+                        return "...";
                 }
+                return "...";
+                
         }
 
         public String reviu(int numVides) {
