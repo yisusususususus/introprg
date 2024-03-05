@@ -29,13 +29,14 @@ public class Ascensor {
                         pis++;
                         return pis;
                 } else if (pis == 10 && esPujant()) {
-                        
+                        pis--;
                         moviment="baixant";
                         return pis;
                 } else if (pis > -1 && esBaixant() ) {
                         pis--;
                         return pis;
                 } else if (pis == -1 && esBaixant() ) {
+                        pis++;
                         moviment="pujant";
                         return pis;
                 }
