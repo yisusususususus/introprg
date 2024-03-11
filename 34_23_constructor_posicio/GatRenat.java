@@ -29,7 +29,7 @@ public class GatRenat {
     }
     
     private boolean posicioValida(String posicio) {
-        return posicio.equals("estirat") || posicio.equals("dret");
+        return posicio.equals("estirat") || posicio.equals("dret") || posicio.equals("assegut");
     }
     
     @Override
