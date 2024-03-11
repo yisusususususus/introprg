@@ -8,7 +8,7 @@ public class GatRenat {
     
     public GatRenat(int novesVides, String posicioInicial) {
         vides = novesVides;
-        posicio = posicioInicial
+        posicio = posicioInicial;
     }
     
     public int getVides() { return vides; }
@@ -19,10 +19,10 @@ public class GatRenat {
     public String toString() {
         return String.format("Vides: %d. Posició: %s", vides, posicio);
     }
-    public static void main(String[] args) {
+    /*public static void main(String[] args) {
         GatRenat renat = new GatRenat(7);
         System.out.println(renat);
-    }
+    }*/
     
     public static void main(String[] args) {
     System.out.println(new GatRenat(7, "estirat"));
