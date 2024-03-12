@@ -10,12 +10,10 @@ public class GatRenat {
     }
 
     public GatRenat(int vides) {
-        // Reutilitza el constructor per defecte
         setVides(vides);
     }
 
     public GatRenat(String posicio) {
-        // Reutilitza el constructor per defecte
         setPosicio(posicio);
     }
 
@@ -37,6 +35,8 @@ public class GatRenat {
     public void setPosicio(String posicioInicial) {
         if (posicioValida(posicioInicial)) {
             posicio = posicioInicial;
+        } else {
+                posicio = "estirat";
         }
     }
 
