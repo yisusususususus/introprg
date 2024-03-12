@@ -29,9 +29,7 @@ public class GatRenat {
     public void setVides(int novesVides) {
         if (novesVides >= 0) {
             vides = novesVides;
-        } else {
-            posicio = "estirat";
-        }
+        } 
     }
 
     public String getPosicio() { return posicio; }
@@ -39,6 +37,8 @@ public class GatRenat {
     public void setPosicio(String posicioInicial) {
         if (posicioValida(posicioInicial)) {
             posicio = posicioInicial;
+        } else {
+            posicio = "estirat";
         }
     }
 
