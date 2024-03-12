@@ -20,7 +20,7 @@ public class GatRenat {
 
     public GatRenat(int vides, String posicio) {
         setVides(vides);
-        this.vides = vides;
+        
         setPosicio(posicio);
     }
 
