@@ -11,6 +11,7 @@ public class GatRenat {
 
     public GatRenat(int vides) {
         setVides(vides);
+        this.vides = vides;
     }
 
     public GatRenat(String posicio) {
