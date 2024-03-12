@@ -4,7 +4,7 @@
 */
 public class GatRenat {
     private int vides = 7;
-    private String posicio;
+    private String posicio = "estirat";
 
     public GatRenat() {
     }
@@ -51,6 +51,7 @@ public class GatRenat {
 
     public static void main(String[] args) {
         GatRenat[] renats = {
+                
                 new GatRenat(),         // tot per defecte
                 new GatRenat(8),        // 8 vides i posició per defecte
                 new GatRenat("dret"),   // posició dret i vides per defecte
