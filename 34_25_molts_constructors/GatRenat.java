@@ -10,12 +10,12 @@ public class GatRenat {
     }
 
     public GatRenat(int vides) {
-        this(); // Reutilitza el constructor per defecte
+        // Reutilitza el constructor per defecte
         setVides(vides);
     }
 
     public GatRenat(String posicio) {
-        this(); // Reutilitza el constructor per defecte
+        // Reutilitza el constructor per defecte
         setPosicio(posicio);
     }
 
