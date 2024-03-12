@@ -29,6 +29,8 @@ public class GatRenat {
     public void setVides(int novesVides) {
         if (novesVides >= 0) {
             vides = novesVides;
+        } else {
+            posicio = "estirat";
         }
     }
 
