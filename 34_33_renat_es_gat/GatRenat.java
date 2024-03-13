@@ -3,35 +3,99 @@
 *propiedades como vidas y posicion. 
 */
 public class GatRenat extends Gat {
-    public boolean esViu() {
-        // Utiliza getVides() heredado de Gat
-        return getVides() > 0;
-    }
+        private int vides = 7;
+        private String posicio = "estirat";
+        private String Aixecat = "ja m'aixeco";
+        private String Seu = "ja m'assec";
+        private String Estirat = "ja m'estiro";
+        private boolean dret = false;
+        private boolean estirat = true;
+        private boolean assegut = false;
+        private boolean viu = true;
+        
+        public int getVides(){
+                return vides;
+        }
+        public void setVides(int novesVides) {   // modifica el nombre de vides si ens donen un de vàlid
+                if (novesVides >= 0) {
+                    vides = novesVides;    
+                }
+        }
+        public String getPosicio() {
+                return posicio;
+        }
+        public void setPosicio(String novesPosicio) {   
+                if (novesPosicio.equals("dret") || novesPosicio.equals("assegut") || novesPosicio.equals("estirat")) {
+                    posicio = novesPosicio;
+                }
+        }
+        public String seu() {
+                String res = "passo de fer res";
+                if(!posicio.equals("assegut")){
+                        posicio = "assegut";
+                        estirat = false;
+                        dret=false;
+                        assegut=true;
+                        return Seu;
+                }
+                posicio="assegut";
+                estirat = false;
+                dret=false;
+                assegut=true;
+                return res;
+        }
 
-    public boolean esDret() {
-        // Utiliza getPosicio() heredado de Gat
-        return "dret".equals(getPosicio());
-    }
+        public String estirat() {
+                String res = "passo de fer res";
+                if(!posicio.equals("estirat")){
+                        posicio="estirat";
+                        estirat = true;
+                        dret=false;
+                        assegut=false;
+                        return Estirat;
+                }
+                posicio="estirat";
+                estirat = true;
+                dret=false;
+                assegut=false;
+                return res;
+        }
+        
+        public String aixecat() {   
+                String res = "passo de fer res";
+                if(!posicio.equals("dret")){
+                        posicio="dret";
+                        estirat = false;
+                        dret=true;
+                        assegut=false;
+                        return Aixecat;
+                }
+                posicio="dret";
+                estirat = false;
+                dret=true;
+                assegut=false;
+                return res;
 
-    public boolean esAssegut() {
-        // Utiliza getPosicio() heredado de Gat
-        return "assegut".equals(getPosicio());
-    }
-
-    public boolean esEstirat() {
-        // Utiliza getPosicio() heredado de Gat
-        return "estirat".equals(getPosicio());
-    }
-
-    public String aixecat() {
-        return "ja m'aixeco";
-    }
-
-    public String seu() {
-        return "ja m'assec";
-    }
-
-    public String estirat() {
-        return "ja m'estiro";
-    }
+        }
+        public boolean esDret(){
+               
+                return dret;
+         
+        }
+        public boolean esAssegut(){
+                
+                
+                return assegut;
+         
+        }
+        public boolean esEstirat(){
+               
+                
+                return estirat;
+         
+        }
+        public boolean esViu(){ 
+               
+                return viu;    
+        }
 }
