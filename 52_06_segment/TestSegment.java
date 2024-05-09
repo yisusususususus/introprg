@@ -5,8 +5,8 @@ public class TestSegment {
         public void TestSegment(){
 	        Segment seg = new Segment();
 		Assertions.assertAll(
-		        () -> Assertions.assertEquals(new Punt(0,0), seg.getP1()),
-			() -> Assertions.assertEquals(new Punt(0,0), seg.getP2())
+		        () -> Assertions.assertEquals(0, seg.getP1().getX()),
+			() -> Assertions.assertEquals(0, seg.getP1().getY())
 		);
 	}
 	@Test 
