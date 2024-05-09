@@ -44,7 +44,7 @@ public class Segment {
 
         @Override
         public String toString() {
-                return String.format("Segment[(%d,%d),(%d,%d)]", p1.getX(), p1.getY(), p2.getX(), p2.getY());
+                return String.format("Segment(%s, %s) s1,longitud: %.2f", p1.getX(), p1.getY(), p2.getX(), p2.getY());
         }
 }
 
