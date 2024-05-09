@@ -4,6 +4,12 @@
          int y1 = 0;// args[1] si hi és i és enter, o 0 altrament
          int x2 = 0;// args[2] si hi és i és enter, o 0 altrament
          int y2 = 0;// args[3] si hi és i és enter, o 0 altrament
+         if (args.length >= 4) {
+                x1 = Integer.parseInt(args[0]);
+                y1 = Integer.parseInt(args[1]);
+                x2 = Integer.parseInt(args[2]);
+                y2 = Integer.parseInt(args[3]);
+         }
          Punt punt1 = new Punt(x1, y1);
          Punt punt2 = new Punt(x2, y2);
          Segment segment1 = new Segment(punt1, punt2);
