@@ -18,4 +18,8 @@ public class Punt {
                  this.y = y;
              }
              public void suma(Punt p) { x+=p.x; y+=p.y;}
+             @Override
+             public String toString() {
+                        return String.format("Punt(%d, %d)", x, y);
+             }
 }
