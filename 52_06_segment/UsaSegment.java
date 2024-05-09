@@ -4,11 +4,25 @@
          int y1 = 0;// args[1] si hi és i és enter, o 0 altrament
          int x2 = 0;// args[2] si hi és i és enter, o 0 altrament
          int y2 = 0;// args[3] si hi és i és enter, o 0 altrament
-         if (args.length >= 4) {
+         if (args.length >= 1 && UtilString.esEnter(args[0])) {
                 x1 = Integer.parseInt(args[0]);
+         } else {
+                x1 = 0;
+         }     
+         if (args.length >= 2 && UtilString.esEnter(args[1])) {
                 y1 = Integer.parseInt(args[1]);
+         } else {
+                y1 = 0;
+         }
+         if (args.length >= 3 && UtilString.esEnter(args[2])) {
                 x2 = Integer.parseInt(args[2]);
+         } else {
+                x2 = 0;
+         }
+         if (args.length >= 4 && UtilString.esEnter(args[3])) {
                 y2 = Integer.parseInt(args[3]);
+         } else {
+                y2 = 0;
          }
          Punt punt1 = new Punt(x1, y1);
          Punt punt2 = new Punt(x2, y2);
