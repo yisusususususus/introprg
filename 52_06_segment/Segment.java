@@ -45,7 +45,7 @@ public class Segment {
         @Override
         public String toString() {
                 double longitud = longitud();
-                return String.format("Segment(%s, %s) s1,longitud: %.2f", p1, p2, longitud());
+                return String.format("Segment(%s, %s) s1,longitud: %.2f", p1, p2, longitud);
         }
 }
 
