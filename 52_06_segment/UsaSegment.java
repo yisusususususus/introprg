@@ -1,3 +1,6 @@
+ /*
+*Demanen modificar la classe Punt per usar una matriu d'enters de dues dimensions per a les coordenades *x i y. L'objectiu és que els tests TestPunt i TestSegment passin sense alterar-los.
+*/
  public class UsaSegment {
      public static void main(String[] args){
          int x1 = 0;// args[0] si hi és i és enter, o 0 altrament

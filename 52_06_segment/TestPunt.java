@@ -1,3 +1,6 @@
+/*
+*Demanen modificar la classe Punt per usar una matriu d'enters de dues dimensions per a les coordenades *x i y. L'objectiu és que els tests TestPunt i TestSegment passin sense alterar-los.
+*/
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Assertions;
 public class TestPunt {
