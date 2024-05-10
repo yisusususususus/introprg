@@ -1,3 +1,6 @@
+/*
+*Modifica la classe Punt per utilitzar una matriu d'enters de dues dimensions, on coord[0] representa *la coordenada x i coord[1] la coordenada y. Garanteix que els tests TestPunt i TestSegment passin *sense cap modificació.
+*/
 public class UsaPunt {
      public static void main(String[] args){
          int x1 = 0;// args[0] si hi és i és enter, o 0 altrament

@@ -1,3 +1,6 @@
+/*
+*Modifica la classe Punt per utilitzar una matriu d'enters de dues dimensions, on coord[0] representa *la coordenada x i coord[1] la coordenada y. Garanteix que els tests TestPunt i TestSegment passin *sense cap modificació.
+*/
 public class Punt {
             private int x = 0;
             public int getX() {
