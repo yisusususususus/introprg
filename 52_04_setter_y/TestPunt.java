@@ -1,3 +1,6 @@
+/*
+*Demanen afegir el mètode setY() a la classe Punt, seguint un procediment similar al de setX(), verificant primer que falli, després realitzant els canvis necessaris perquè passin les proves. Després d'això, s'espera que la classe "UsaPunt" funcioni correctament, definint les coordenades amb els arguments d'entrada.
+*/
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Assertions;
 public class TestPunt {
