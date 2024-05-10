@@ -1,3 +1,6 @@
+/*
+* Demanen afegir un nou test per verificar que el mètode "suma" de la classe Punt funcioni correctament, afegint el codi proporcionat. Després d'executar les proves, s'espera que el codi d'exemple "UsaPunt" també funcioni correctament. No es demana modificar els tests previs, simplement afegir nous tests a TestPunt.java.
+*/
 public class UtilString {
         public static boolean esEnter(String text) {
 	        boolean esEnter = true;
