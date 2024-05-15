@@ -48,7 +48,7 @@ public class Client {
             } else {
                 precio = 540;
             }
-            returnador += String.format("    %s %s: %d%s€\n", getLloguers().get(i).getVehicle().getMarca(), getLloguers().get(i).getVehicle().getModel(), precio, ".0");
+            returnador += String.format("   %s %s: %d%s€\n", getLloguers().get(i).getVehicle().getMarca(), getLloguers().get(i).getVehicle().getModel(), precio, ".0");
         }
         returnador += String.format("Import a pagar: 810.0€\n");
         returnador += String.format("Punts guanyats: 4\n");
