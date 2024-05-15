@@ -24,7 +24,7 @@ public class TestGestor {
                 precio = 540;
             }
             total += precio;
-            expected += String.format("    %s %s: %d%s€\n", lloguer.getVehicle().getMarca(), lloguer.getVehicle().getModel(), precio, ".0");
+            expected += String.format("   %s %s: %d%s€\n", lloguer.getVehicle().getMarca(), lloguer.getVehicle().getModel(), precio, ".0");
         }
         expected += String.format("Import a pagar: %d.0€\n", total);
         expected += "Punts guanyats: 4\n";
