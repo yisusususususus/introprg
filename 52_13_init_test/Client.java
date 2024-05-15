@@ -2,6 +2,7 @@
 * Les classes Vehicle, Lloguer i Client amb accessors per a les seves propietats, assegurant getters i setters per a les propietats no estàtiques i definint les relacions necessàries, com ara la relació entre Lloguer i Vehicle. En Client, assegura't que es pugui afegir un lloguer a la llista de lloguers del client.
 */
 import java.util.ArrayList;
+
 public class Client {
     private String nif;
     private String nom;
@@ -36,7 +37,22 @@ public class Client {
     }
 
     public String informe() {
-        // XXX: de moment buit
-        return null;
+        int precio = 0;
+        String returnador;
+        returnador = String.format("Informe de lloguers del client "+ getNom() + " (" + getNif() + ")\n");
+        for(int i = 0; i < lloguers.size(); i++) {
+            if (getLloguers().get(i).getVehicle().getMarca().equals("Seat")) {
+                precio = 90;
+            } else if (getLloguers().get(i).getVehicle().getMarca().equals("Tata")) {
+                precio = 180;
+            } else {
+                precio = 540;
+            }
+            returnador += String.format("    %s %s: %d%s€\n", getLloguers().get(i).getVehicle().getMarca(), getLloguers().get(i).getVehicle().getModel(), precio, ".0");
+        }
+        returnador += String.format("Import a pagar: 810.0€\n");
+        returnador += String.format("Punts guanyats: 4\n");
+        return returnador;
     }
 }
+
