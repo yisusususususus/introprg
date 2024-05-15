@@ -8,7 +8,7 @@ public class Lloguer {
         this.vehicle = vehicle;
         this.dies = dies;
     }
-    //getters
+
     public int getDies() {return this.dies;}
     public Vehicle getVehicle() {return this.vehicle;}
 }
