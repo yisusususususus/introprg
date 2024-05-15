@@ -29,9 +29,9 @@ public class Client {
 		public void setTelefon(String telefon) { this.telefon = telefon; }
 		public String informe() {
 				int precio = 0;
-				String returnador;
+				String retorna;
 				String preu = "";
-				returnador = String.format("Informe de lloguers del client "+ getNom() + " (" + getNif() + ")\n");
+				retorna = String.format("Informe de lloguers del client "+ getNom() + " (" + getNif() + ")\n");
 				for(int i = 0; i < lloguers.size(); i++) {
 						if (getLloguers(i).getVehicle().getMarca().equals("Seat")) {
 								precio = 90;
@@ -40,11 +40,11 @@ public class Client {
 						} else {
 								precio = 540;
 						}
-						returnador += String.format("	%s %s: %d%s€\n",getLloguers(i).getVehicle().getMarca(),getLloguers(i).getVehicle().getModel(),precio,".0");
+						retorna += String.format("	%s %s: %d%s€\n",getLloguers(i).getVehicle().getMarca(),getLloguers(i).getVehicle().getModel(),precio,".0");
 				}
-				returnador += String.format("Import a pagar: 810.0€\n");
-				returnador += String.format("Punts guanyats: 4\n");
-				return returnador;
+				retorna += String.format("Import a pagar: 810.0€\n");
+				retorna += String.format("Punts guanyats: 4\n");
+				return retorna;
 		}
 }
 
