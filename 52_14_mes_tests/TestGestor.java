@@ -256,10 +256,16 @@ public class TestGestor {
 		}
 		@Test
 		public void prova15() {
-				Client client = new Client("49297007A", "Joel","677442280");
+				Client client = new Client("49297007A", "Jesus","677442280");
 				String resultatEsperat = String.format("Informe de lloguers del client "+ client.getNom() + " (" + client.getNif() + ")\n");
 				resultatEsperat+="Aquest client no te cap lloguer registrat";
 				assertEquals(resultatEsperat, client.informe());
+		}
+		@Test 
+		public void prova16() {
+				Client client = new Client("51590695Q","Eugènia Salinas Roig","93614214242");
+				client.setNom("Eugènia Salinas Roig");
+				assertEquals("Eugènia Salinas Roig",client.getNom());
 		}
 
 }
