@@ -15,9 +15,9 @@ public class GestorLite {
                 return client;
         }
         public static void mostraClient (Client client) {
-                System.out.printf("Client: %s%n %s%n %s%nLloguers: %d%n", client.getNom(), client.getNif(), client.getTelefon(), client.getLloguers().size());
+                System.out.printf("Client: %s%n                 %s%n            %s%nLloguers: %d%n", client.getNom(), client.getNif(), client.getTelefon(), client.getLloguers().size());
                 for (int i = 0; i < client.getLloguers().size(); i++) {
-                        System.out.printf("%d.vehicle: %s %s%n dies llogats: %d%n", i+1, client.getLloguers().get(i).getVehicle().getMarca(),client.getLloguers().get(i).getVehicle().getModel(),client.getLloguers().get(i).getDies());
+                        System.out.printf("             %d. vehicle: %s %s%n            dies llogats: %d%n", i+1, client.getLloguers().get(i).getVehicle().getMarca(),client.getLloguers().get(i).getVehicle().getModel(),client.getLloguers().get(i).getDies());
                 }
         }
 }
