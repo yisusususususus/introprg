@@ -35,7 +35,7 @@ return resultat;
 
 		                bonificacions ++;
 
-		                if (lloguer.getVehicle().getCategoria() == Vehicle.LUXE && lloguer.getDies()>1 ) {
+		                if (lloguer.getVehicle().getCategoria() == Vehicle.BASIC && lloguer.getDies()>1 ) {
 				                bonificacions ++;
 						                }
 
