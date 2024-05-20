@@ -10,13 +10,11 @@ public class Lloguer {
         this.dies = dies;
     }
 
-    public int getDies() {
-        return this.dies;
-    }
+    public int getDies()     { return dies; }
+    public void setDies(int dies) { this.dies = dies; }
 
-    public Vehicle getVehicle() {
-        return this.vehicle;
-    }
+    public Vehicle getVehicle() { return vehicle; }
+    public void setVehicle(Vehicle vehicle) { this.vehicle = vehicle; }
 
     public Double quantitat() {
         double quantitat = 0;
