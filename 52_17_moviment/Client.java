@@ -25,30 +25,26 @@ public class Client {
 	public String informe() {
                 double total = 0;
                 int bonificacions = 0;
-                String resultat = "Informe de lloguers del client " +
-                    getNom() +
-                    " (" + getNif() + ")\n";
+                String resultat = "Informe de lloguers del client " + getNom() + " (" + getNif() + ")\n";
+if(lloguers.size() == 0) {
+        resultat += "Aquest client no te cap lloguer registrat";
+return resultat;
+}
                 for (Lloguer lloguer: lloguers) {
-                
-                    double quantitat = lloguer.quantitat();
+		                double quantitat = lloguer.quantitat();
 
-                    bonificacions ++;
+		                bonificacions ++;
 
-                    if (lloguer.getVehicle().getCategoria() == Vehicle.LUXE &&
-                            lloguer.getDies()>1 ) {
-                        bonificacions ++;
-                    }
+		                if (lloguer.getVehicle().getCategoria() == Vehicle.LUXE && lloguer.getDies()>1 ) {
+				                bonificacions ++;
+						                }
 
-                    resultat += "\t" +
-                        lloguer.getVehicle().getMarca() +
-                        " " +
-                        lloguer.getVehicle().getModel() + ": " +
-                        (quantitat * 30) + "€" + "\n";
-                    total += quantitat * 30;
+		                resultat += "\t" + lloguer.getVehicle().getMarca() + " " + lloguer.getVehicle().getModel() + ": " + (quantitat * 30) + "€" + "\n";
+		                total += quantitat * 30;
                 }
 
-                resultat += "Import a pagar: " + total + "€\n" +
-                    "Punts guanyats: " + bonificacions + "\n";
+                resultat += "Import a pagar: " + total + "€\n" + "Punts guanyats: " + bonificacions + "\n";
                 return resultat;
-	}
+        }
+	
 }
