@@ -4,47 +4,75 @@
 */
 import java.util.ArrayList;
 public class Client {
-	private String nif;
-	private String nom;
-	private String telefon;
-	ArrayList<Lloguer> lloguers = new ArrayList<Lloguer>();
-	public Client(String nif, String nom, String telefon) {
-		this.nif = nif;
-		this.nom = nom;
-		this.telefon = telefon;
-		this.lloguers = new ArrayList<Lloguer>();
-			}
-	public String getNif()     { return nif; }
-	public String getNom()     { return nom; }
-	public String getTelefon() { return telefon; }
-	public Lloguer getLloguers(int posicio) { return lloguers.get(posicio); }
-	public int getSize() { return lloguers.size();}
-	public void setLloguers(Lloguer lloguer) { this.lloguers.add(lloguer);}
-	public void setNif(String nif) { this.nif = nif; }
-	public void setNom(String nom) { this.nom = nom; }
-	public void setTelefon(String telefon) { this.telefon = telefon; }
-	public String informe() {
-		int precio = 0;
-		String retorna;
-		String preu = "";
-		retorna = String.format("Informe de lloguers del client "+ getNom() + " (" + getNif() + ")\n");
-		if (lloguers.size() == 0) {
-			retorna += "Aquest client no te cap lloguer registrat";
-			return retorna;
-		}
-		for(int i = 0; i < lloguers.size(); i++) {
-			if (getLloguers(i).getVehicle().getMarca().equals("Seat")) {
-				precio = 90;
-			} else if (getLloguers(i).getVehicle().getMarca().equals("Tata")) {
-				precio = 180;
-			} else {
-				precio = 540;
-			}
-			retorna += String.format("	%s %s: %d%s€\n",getLloguers(i).getVehicle().getMarca(),getLloguers(i).getVehicle().getModel(),precio,".0");
-		}
-		retorna += String.format("Import a pagar: 810.0€\n");
-		retorna += String.format("Punts guanyats: 4\n");
-		return retorna;
-	}
+    private String nif="null";
+    private String nom="null";
+    private String telefon="null";
+    private static final double EUROS_PER_UNITAT_DE_COST = 30;    
+    private ArrayList<Lloguer> lloguers;
+    public Client(String nif, String nom, String telefon) {
+        this.nif = nif;
+        this.nom = nom;
+        this.telefon = telefon;
+        this.lloguers = new ArrayList<Lloguer>();
+    }
+    public Client() {
+    }
+    public String getNif()     { return nif; }
+    public String getNom()     { return nom; }
+    public String getTelefon() { return telefon; }
+    public ArrayList<Lloguer> getLloguers() { return lloguers; }
+    public void addLloguers(Lloguer lloguer) { 
+        lloguers.add(lloguer);
+    }
+    
+    public void setNif(String nif) { this.nif = nif; }
+    public void setNom(String nom) { this.nom = nom; }
+    public void setTelefon(String telefon) { this.telefon = telefon; }
+
+    private double importTotal(){
+        double total=0;
+        for (Lloguer lloguer: lloguers) {
+            total += lloguer.sumaQuantitats() * EUROS_PER_UNITAT_DE_COST;
+        }
+        return total;
+    }
+    
+    private int bonificacionsTotal(){
+        int bonificacions=0;
+        for (Lloguer lloguer: lloguers) {
+            bonificacions += lloguer.bonificacions();
+        }
+        return bonificacions;
+    }
+    
+    private String composaCapsalera(){
+        return "Informe de lloguers del client " +
+            getNom() +
+            " (" + getNif() + ")\n";
+    }
+    
+    private String composaDetall(){
+        String resultat="";
+        for (Lloguer lloguer: lloguers) {
+            resultat += "\t" +
+                lloguer.getVehicle().getMarca() +
+                " " +
+                lloguer.getVehicle().getModel() + ": " +
+                ( lloguer.sumaQuantitats() * EUROS_PER_UNITAT_DE_COST) + "€" + "\n";
+        }
+        return resultat;
+    }
+    
+    private String composaPeu(){
+        return "Import a pagar: " + importTotal() + "€\n" +
+            "Punts guanyats: " + bonificacionsTotal() + "\n";
+    }
+        
+    public String informe() {
+        return composaCapsalera() +
+           composaDetall() +
+           composaPeu();
+
+    }
 }
 
